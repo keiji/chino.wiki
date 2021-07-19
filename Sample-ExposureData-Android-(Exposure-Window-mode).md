@@ -1,16 +1,16 @@
 ```
 {
-  "id": "Pixel_3-1457306309",
-  "en_version": "18212002104",
+  "id": "Pixel_3-67964112",
+  "en_version": "18212418000",
   "exposure_summary": null,
   "exposure_informations": null,
   "daily_summaries": [
     {
-      "DaysSinceEpoch": 18784,
+      "DateMillisSinceEpoch": -1226205184,
       "DaySummary": {
         "MaximumScore": 2040.0,
-        "ScoreSum": 113880.0,
-        "WeightedDurationSum": 113880.0
+        "ScoreSum": 121020.0,
+        "WeightedDurationSum": 121020.0
       },
       "ConfirmedClinicalDiagnosisSummary": {
         "MaximumScore": 0.0,
@@ -19,8 +19,8 @@
       },
       "ConfirmedTestSummary": {
         "MaximumScore": 2040.0,
-        "ScoreSum": 113880.0,
-        "WeightedDurationSum": 113880.0
+        "ScoreSum": 121020.0,
+        "WeightedDurationSum": 121020.0
       },
       "RecursiveSummary": {
         "MaximumScore": 0.0,
@@ -34,11 +34,67 @@
       }
     },
     {
-      "DaysSinceEpoch": 18785,
+      "DateMillisSinceEpoch": -1139805184,
+      "DaySummary": {
+        "MaximumScore": 2040.0,
+        "ScoreSum": 28740.0,
+        "WeightedDurationSum": 28740.0
+      },
+      "ConfirmedClinicalDiagnosisSummary": {
+        "MaximumScore": 0.0,
+        "ScoreSum": 0.0,
+        "WeightedDurationSum": 0.0
+      },
+      "ConfirmedTestSummary": {
+        "MaximumScore": 2040.0,
+        "ScoreSum": 28740.0,
+        "WeightedDurationSum": 28740.0
+      },
+      "RecursiveSummary": {
+        "MaximumScore": 0.0,
+        "ScoreSum": 0.0,
+        "WeightedDurationSum": 0.0
+      },
+      "SelfReportedSummary": {
+        "MaximumScore": 0.0,
+        "ScoreSum": 0.0,
+        "WeightedDurationSum": 0.0
+      }
+    },
+    {
+      "DateMillisSinceEpoch": -1312605184,
+      "DaySummary": {
+        "MaximumScore": 2040.0,
+        "ScoreSum": 120000.0,
+        "WeightedDurationSum": 120000.0
+      },
+      "ConfirmedClinicalDiagnosisSummary": {
+        "MaximumScore": 0.0,
+        "ScoreSum": 0.0,
+        "WeightedDurationSum": 0.0
+      },
+      "ConfirmedTestSummary": {
+        "MaximumScore": 2040.0,
+        "ScoreSum": 120000.0,
+        "WeightedDurationSum": 120000.0
+      },
+      "RecursiveSummary": {
+        "MaximumScore": 0.0,
+        "ScoreSum": 0.0,
+        "WeightedDurationSum": 0.0
+      },
+      "SelfReportedSummary": {
+        "MaximumScore": 0.0,
+        "ScoreSum": 0.0,
+        "WeightedDurationSum": 0.0
+      }
+    },
+    {
+      "DateMillisSinceEpoch": -1485405184,
       "DaySummary": {
         "MaximumScore": 1980.0,
-        "ScoreSum": 101940.0,
-        "WeightedDurationSum": 101940.0
+        "ScoreSum": 97800.0,
+        "WeightedDurationSum": 97800.0
       },
       "ConfirmedClinicalDiagnosisSummary": {
         "MaximumScore": 0.0,
@@ -47,8 +103,8 @@
       },
       "ConfirmedTestSummary": {
         "MaximumScore": 1980.0,
-        "ScoreSum": 101940.0,
-        "WeightedDurationSum": 101940.0
+        "ScoreSum": 97800.0,
+        "WeightedDurationSum": 97800.0
       },
       "RecursiveSummary": {
         "MaximumScore": 0.0,
@@ -62,11 +118,11 @@
       }
     },
     {
-      "DaysSinceEpoch": 18786,
+      "DateMillisSinceEpoch": -1399005184,
       "DaySummary": {
-        "MaximumScore": 2040.0,
-        "ScoreSum": 50220.0,
-        "WeightedDurationSum": 50220.0
+        "MaximumScore": 1200.0,
+        "ScoreSum": 94800.0,
+        "WeightedDurationSum": 94800.0
       },
       "ConfirmedClinicalDiagnosisSummary": {
         "MaximumScore": 0.0,
@@ -74,65 +130,9 @@
         "WeightedDurationSum": 0.0
       },
       "ConfirmedTestSummary": {
-        "MaximumScore": 2040.0,
-        "ScoreSum": 50220.0,
-        "WeightedDurationSum": 50220.0
-      },
-      "RecursiveSummary": {
-        "MaximumScore": 0.0,
-        "ScoreSum": 0.0,
-        "WeightedDurationSum": 0.0
-      },
-      "SelfReportedSummary": {
-        "MaximumScore": 0.0,
-        "ScoreSum": 0.0,
-        "WeightedDurationSum": 0.0
-      }
-    },
-    {
-      "DaysSinceEpoch": 18782,
-      "DaySummary": {
-        "MaximumScore": 2040.0,
-        "ScoreSum": 38940.0,
-        "WeightedDurationSum": 38940.0
-      },
-      "ConfirmedClinicalDiagnosisSummary": {
-        "MaximumScore": 0.0,
-        "ScoreSum": 0.0,
-        "WeightedDurationSum": 0.0
-      },
-      "ConfirmedTestSummary": {
-        "MaximumScore": 2040.0,
-        "ScoreSum": 38940.0,
-        "WeightedDurationSum": 38940.0
-      },
-      "RecursiveSummary": {
-        "MaximumScore": 0.0,
-        "ScoreSum": 0.0,
-        "WeightedDurationSum": 0.0
-      },
-      "SelfReportedSummary": {
-        "MaximumScore": 0.0,
-        "ScoreSum": 0.0,
-        "WeightedDurationSum": 0.0
-      }
-    },
-    {
-      "DaysSinceEpoch": 18783,
-      "DaySummary": {
-        "MaximumScore": 2100.0,
-        "ScoreSum": 78900.0,
-        "WeightedDurationSum": 78900.0
-      },
-      "ConfirmedClinicalDiagnosisSummary": {
-        "MaximumScore": 0.0,
-        "ScoreSum": 0.0,
-        "WeightedDurationSum": 0.0
-      },
-      "ConfirmedTestSummary": {
-        "MaximumScore": 2100.0,
-        "ScoreSum": 78900.0,
-        "WeightedDurationSum": 78900.0
+        "MaximumScore": 1200.0,
+        "ScoreSum": 94800.0,
+        "WeightedDurationSum": 94800.0
       },
       "RecursiveSummary": {
         "MaximumScore": 0.0,
@@ -149,318 +149,80 @@
   "exposure_windows": [
     {
       "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622851200000,
+      "DateMillisSinceEpoch": 1626480000000,
       "Infectiousness": 1,
       "ReportType": 1,
       "ScanInstances": [
         {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 33
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 33
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 35,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 38
-        },
-        {
-          "MinAttenuationDb": 35,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 36,
+          "MinAttenuationDb": 38,
           "SecondsSinceLastScan": 300,
           "TypicalAttenuationDb": 39
         },
         {
-          "MinAttenuationDb": 35,
+          "MinAttenuationDb": 39,
           "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 37
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 35
-        },
-        {
-          "MinAttenuationDb": 35,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 35,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 35,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 37
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 36,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 31,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 32
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 32
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 32
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 50,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 55
-        },
-        {
-          "MinAttenuationDb": 49,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 56
-        },
-        {
-          "MinAttenuationDb": 47,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 50
+          "TypicalAttenuationDb": 39
         },
         {
           "MinAttenuationDb": 39,
           "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 42
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
         }
       ]
     },
     {
       "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
+      "DateMillisSinceEpoch": 1626307200000,
       "Infectiousness": 1,
       "ReportType": 1,
       "ScanInstances": [
         {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 30,
+          "MinAttenuationDb": 48,
           "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 34
+          "TypicalAttenuationDb": 50
         },
         {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 30,
+          "MinAttenuationDb": 48,
           "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 34
+          "TypicalAttenuationDb": 48
         },
         {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 30,
+          "MinAttenuationDb": 49,
           "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 33
+          "TypicalAttenuationDb": 50
+        },
+        {
+          "MinAttenuationDb": 49,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 51
         }
       ]
     },
     {
       "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
+      "DateMillisSinceEpoch": 1626480000000,
       "Infectiousness": 1,
       "ReportType": 1,
       "ScanInstances": [
         {
-          "MinAttenuationDb": 26,
+          "MinAttenuationDb": 40,
           "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 28
-        },
-        {
-          "MinAttenuationDb": 16,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 19
+          "TypicalAttenuationDb": 41
         },
         {
           "MinAttenuationDb": 40,
           "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 42
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
         },
         {
           "MinAttenuationDb": 40,
@@ -471,27 +233,169 @@
     },
     {
       "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
+      "DateMillisSinceEpoch": 1626393600000,
       "Infectiousness": 1,
       "ReportType": 1,
       "ScanInstances": [
         {
-          "MinAttenuationDb": 39,
+          "MinAttenuationDb": 41,
           "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 42
+          "TypicalAttenuationDb": 45
         },
         {
-          "MinAttenuationDb": 39,
+          "MinAttenuationDb": 41,
           "SecondsSinceLastScan": 300,
           "TypicalAttenuationDb": 43
         },
         {
-          "MinAttenuationDb": 36,
+          "MinAttenuationDb": 41,
           "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 38
+          "TypicalAttenuationDb": 44
         },
         {
-          "MinAttenuationDb": 35,
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 46
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626652800000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 32,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 34
+        },
+        {
+          "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 32
+        },
+        {
+          "MinAttenuationDb": 32,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 35
+        },
+        {
+          "MinAttenuationDb": 32,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 33
+        },
+        {
+          "MinAttenuationDb": 32,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 34
+        },
+        {
+          "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 34
+        },
+        {
+          "MinAttenuationDb": 32,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 34
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 33
+        },
+        {
+          "MinAttenuationDb": 32,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 34
+        },
+        {
+          "MinAttenuationDb": 32,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 33
+        },
+        {
+          "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 34
+        },
+        {
+          "MinAttenuationDb": 30,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 34
+        },
+        {
+          "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 34
+        },
+        {
+          "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 33
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 55,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 61
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 63
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 62
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 38,
           "SecondsSinceLastScan": 300,
           "TypicalAttenuationDb": 39
         }
@@ -499,260 +403,27 @@
     },
     {
       "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
+      "DateMillisSinceEpoch": 1626566400000,
       "Infectiousness": 1,
       "ReportType": 1,
       "ScanInstances": [
         {
-          "MinAttenuationDb": 41,
+          "MinAttenuationDb": 39,
           "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 45
+          "TypicalAttenuationDb": 40
         },
         {
-          "MinAttenuationDb": 41,
+          "MinAttenuationDb": 38,
           "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 48
-        },
-        {
-          "MinAttenuationDb": 52,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 60
-        },
-        {
-          "MinAttenuationDb": 48,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 51
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 35,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 34,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 41,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 43
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 14,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 15
-        },
-        {
-          "MinAttenuationDb": 15,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 16
-        },
-        {
-          "MinAttenuationDb": 33,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 35
-        },
-        {
-          "MinAttenuationDb": 35,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 38
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623110400000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 16,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 18
-        },
-        {
-          "MinAttenuationDb": 15,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 17
-        },
-        {
-          "MinAttenuationDb": 15,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 17
-        },
-        {
-          "MinAttenuationDb": 15,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 16
-        },
-        {
-          "MinAttenuationDb": 15,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 17
-        },
-        {
-          "MinAttenuationDb": 22,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 24
-        },
-        {
-          "MinAttenuationDb": 19,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 25
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622851200000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 28,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 29
-        },
-        {
-          "MinAttenuationDb": 28,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 28,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 28
-        },
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 28
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 29
-        },
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 29
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622851200000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 28
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 28
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 28
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 28
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 28
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 28
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 28
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 28
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 40,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 46
+          "TypicalAttenuationDb": 40
         },
         {
           "MinAttenuationDb": 40,
           "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 45
+          "TypicalAttenuationDb": 40
         },
         {
-          "MinAttenuationDb": 40,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 45
-        },
-        {
-          "MinAttenuationDb": 37,
+          "MinAttenuationDb": 39,
           "SecondsSinceLastScan": 300,
           "TypicalAttenuationDb": 40
         }
@@ -760,85 +431,128 @@
     },
     {
       "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
+      "DateMillisSinceEpoch": 1626480000000,
       "Infectiousness": 1,
       "ReportType": 1,
       "ScanInstances": [
         {
-          "MinAttenuationDb": 29,
+          "MinAttenuationDb": 37,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 36,
           "SecondsSinceLastScan": 300,
           "TypicalAttenuationDb": 39
         },
         {
-          "MinAttenuationDb": 28,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 31
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 39
         },
         {
-          "MinAttenuationDb": 28,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 28
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 30,
+          "MinAttenuationDb": 37,
           "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 33
+          "TypicalAttenuationDb": 39
         },
         {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 30,
+          "MinAttenuationDb": 37,
           "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 33
+          "TypicalAttenuationDb": 39
         },
         {
-          "MinAttenuationDb": 30,
+          "MinAttenuationDb": 38,
           "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 33
+          "TypicalAttenuationDb": 39
         },
         {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 33
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 180,
+          "TypicalAttenuationDb": 39
         }
       ]
     },
     {
       "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
+      "DateMillisSinceEpoch": 1626393600000,
       "Infectiousness": 1,
       "ReportType": 1,
       "ScanInstances": [
         {
-          "MinAttenuationDb": 48,
+          "MinAttenuationDb": 40,
           "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 50
+          "TypicalAttenuationDb": 42
+        },
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 44
+        },
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 44
+        },
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 42
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 56,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 57
+        },
+        {
+          "MinAttenuationDb": 55,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
+        },
+        {
+          "MinAttenuationDb": 60,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 65
+        },
+        {
+          "MinAttenuationDb": 61,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 65
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626652800000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 64,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 70
+        },
+        {
+          "MinAttenuationDb": 66,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 67
+        },
+        {
+          "MinAttenuationDb": 56,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 59
         },
         {
           "MinAttenuationDb": 56,
@@ -846,327 +560,1112 @@
           "TypicalAttenuationDb": 62
         },
         {
-          "MinAttenuationDb": 50,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 52
+          "MinAttenuationDb": 61,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 66
         },
         {
-          "MinAttenuationDb": 52,
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 73
+        },
+        {
+          "MinAttenuationDb": 60,
           "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 55
+          "TypicalAttenuationDb": 66
         }
       ]
     },
     {
       "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623110400000,
+      "DateMillisSinceEpoch": 1626393600000,
       "Infectiousness": 1,
       "ReportType": 1,
       "ScanInstances": [
         {
-          "MinAttenuationDb": 48,
+          "MinAttenuationDb": 40,
           "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 52
+          "TypicalAttenuationDb": 45
         },
         {
-          "MinAttenuationDb": 43,
+          "MinAttenuationDb": 39,
           "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 51
+          "TypicalAttenuationDb": 41
         },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 56,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 58
+        },
+        {
+          "MinAttenuationDb": 56,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 58
+        },
+        {
+          "MinAttenuationDb": 55,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 56
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 59
+        },
+        {
+          "MinAttenuationDb": 55,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 56
+        },
+        {
+          "MinAttenuationDb": 56,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 58
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 60
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 64
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 64
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 65
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 65
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 65
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 64
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 65
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626652800000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 33,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 35
+        },
+        {
+          "MinAttenuationDb": 32,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 35
+        },
+        {
+          "MinAttenuationDb": 32,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 34
+        },
+        {
+          "MinAttenuationDb": 32,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 34
+        },
+        {
+          "MinAttenuationDb": 33,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 37
+        },
+        {
+          "MinAttenuationDb": 32,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 35
+        },
+        {
+          "MinAttenuationDb": 32,
+          "SecondsSinceLastScan": 180,
+          "TypicalAttenuationDb": 34
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 62
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 63
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 64
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 65
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 61
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 61,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 64
+        },
+        {
+          "MinAttenuationDb": 56,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 59
+        },
+        {
+          "MinAttenuationDb": 60,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 62
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 63
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
         {
           "MinAttenuationDb": 42,
           "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 53
+          "TypicalAttenuationDb": 46
+        },
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 44
+        },
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 42
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 42
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 66,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 77
+        },
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 64
+        },
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 65
+        },
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 65
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 64,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 65
+        },
+        {
+          "MinAttenuationDb": 64,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 68
+        },
+        {
+          "MinAttenuationDb": 64,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 66
+        },
+        {
+          "MinAttenuationDb": 65,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 67
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 63,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 66
+        },
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 65
+        },
+        {
+          "MinAttenuationDb": 63,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 65
+        },
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 65
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 64,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 72
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 65
+        },
+        {
+          "MinAttenuationDb": 61,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 67
+        },
+        {
+          "MinAttenuationDb": 61,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 66
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 42
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 42
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 42
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 61
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 62
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 43,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 45
         },
         {
           "MinAttenuationDb": 43,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 52
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 45,
-          "SecondsSinceLastScan": 300,
+          "SecondsSinceLastScan": 240,
           "TypicalAttenuationDb": 47
-        },
-        {
-          "MinAttenuationDb": 48,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 51
-        },
-        {
-          "MinAttenuationDb": 44,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 49
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 32
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 45,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 52
-        },
-        {
-          "MinAttenuationDb": 48,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 52
         },
         {
           "MinAttenuationDb": 47,
           "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 51
+          "TypicalAttenuationDb": 50
         },
         {
-          "MinAttenuationDb": 48,
+          "MinAttenuationDb": 43,
+          "SecondsSinceLastScan": 180,
+          "TypicalAttenuationDb": 50
+        },
+        {
+          "MinAttenuationDb": 44,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 50
+        },
+        {
+          "MinAttenuationDb": 44,
           "SecondsSinceLastScan": 300,
           "TypicalAttenuationDb": 52
+        },
+        {
+          "MinAttenuationDb": 43,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 52
+        },
+        {
+          "MinAttenuationDb": 43,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 59
         }
       ]
     },
     {
       "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622851200000,
+      "DateMillisSinceEpoch": 1626307200000,
       "Infectiousness": 1,
       "ReportType": 1,
       "ScanInstances": [
-        {
-          "MinAttenuationDb": 16,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 20
-        },
-        {
-          "MinAttenuationDb": 17,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 19
-        },
-        {
-          "MinAttenuationDb": 17,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 19
-        },
-        {
-          "MinAttenuationDb": 18,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 20
-        },
-        {
-          "MinAttenuationDb": 17,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 19
-        },
-        {
-          "MinAttenuationDb": 14,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 15
-        },
-        {
-          "MinAttenuationDb": 15,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 16
-        },
-        {
-          "MinAttenuationDb": 15,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 18
-        },
-        {
-          "MinAttenuationDb": 15,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 17
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 42,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 48
-        },
         {
           "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 39,
           "SecondsSinceLastScan": 300,
           "TypicalAttenuationDb": 44
         },
         {
           "MinAttenuationDb": 40,
           "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 46
+          "TypicalAttenuationDb": 40
         },
         {
           "MinAttenuationDb": 40,
           "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        },
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 42
+        },
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        },
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 59
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 59
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 40
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 61,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 71
+        },
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 66
+        },
+        {
+          "MinAttenuationDb": 61,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 71
+        },
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 69
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 59
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 59
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 59
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 43,
+          "SecondsSinceLastScan": 300,
           "TypicalAttenuationDb": 45
+        },
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 47
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 42
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 42
         }
       ]
     },
     {
       "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
+      "DateMillisSinceEpoch": 1626307200000,
       "Infectiousness": 1,
       "ReportType": 1,
       "ScanInstances": [
         {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 30,
+          "MinAttenuationDb": 55,
           "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 31
+          "TypicalAttenuationDb": 60
         },
         {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 31
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
         },
         {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 31
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 59
         },
         {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 31
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
         }
       ]
     },
     {
       "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
+      "DateMillisSinceEpoch": 1626393600000,
       "Infectiousness": 1,
       "ReportType": 1,
       "ScanInstances": [
         {
-          "MinAttenuationDb": 35,
+          "MinAttenuationDb": 39,
           "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
+          "TypicalAttenuationDb": 41
         },
         {
-          "MinAttenuationDb": 35,
+          "MinAttenuationDb": 40,
           "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
+          "TypicalAttenuationDb": 43
         },
         {
-          "MinAttenuationDb": 35,
+          "MinAttenuationDb": 39,
           "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
+          "TypicalAttenuationDb": 42
         },
         {
-          "MinAttenuationDb": 35,
+          "MinAttenuationDb": 40,
           "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
+          "TypicalAttenuationDb": 41
         }
       ]
     },
     {
       "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
+      "DateMillisSinceEpoch": 1626480000000,
       "Infectiousness": 1,
       "ReportType": 1,
       "ScanInstances": [
         {
           "MinAttenuationDb": 38,
-          "SecondsSinceLastScan": 300,
+          "SecondsSinceLastScan": 240,
           "TypicalAttenuationDb": 39
         },
         {
-          "MinAttenuationDb": 46,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 48
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 40
         },
         {
-          "MinAttenuationDb": 44,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 46
+          "MinAttenuationDb": 37,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 39
         },
         {
-          "MinAttenuationDb": 42,
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 38,
           "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 46
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 40
         }
       ]
     },
     {
       "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
+      "DateMillisSinceEpoch": 1626566400000,
       "Infectiousness": 1,
       "ReportType": 1,
       "ScanInstances": [
         {
-          "MinAttenuationDb": 48,
+          "MinAttenuationDb": 59,
           "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 51
+          "TypicalAttenuationDb": 62
         },
         {
-          "MinAttenuationDb": 45,
+          "MinAttenuationDb": 59,
           "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 52
+          "TypicalAttenuationDb": 62
         },
         {
-          "MinAttenuationDb": 48,
+          "MinAttenuationDb": 59,
           "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 51
+          "TypicalAttenuationDb": 66
         },
         {
-          "MinAttenuationDb": 48,
+          "MinAttenuationDb": 59,
           "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 51
+          "TypicalAttenuationDb": 64
         }
       ]
     },
     {
       "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622764800000,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 37,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 38
+        },
+        {
+          "MinAttenuationDb": 37,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 38
+        },
+        {
+          "MinAttenuationDb": 37,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 38
+        },
+        {
+          "MinAttenuationDb": 37,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 38
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 60,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 73
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 68
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 65
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 67
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 62
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 64
+        },
+        {
+          "MinAttenuationDb": 61,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 64
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 61
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 63
+        },
+        {
+          "MinAttenuationDb": 61,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 64
+        },
+        {
+          "MinAttenuationDb": 61,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 62
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 63
+        },
+        {
+          "MinAttenuationDb": 61,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 63
+        },
+        {
+          "MinAttenuationDb": 60,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 62
+        },
+        {
+          "MinAttenuationDb": 60,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 63
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 61,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 67
+        },
+        {
+          "MinAttenuationDb": 61,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 65
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 61
+        },
+        {
+          "MinAttenuationDb": 60,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 61
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 64
+        },
+        {
+          "MinAttenuationDb": 63,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 65
+        },
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 65
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
       "Infectiousness": 1,
       "ReportType": 1,
       "ScanInstances": [
         {
           "MinAttenuationDb": 31,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 32
         },
         {
-          "MinAttenuationDb": 32,
+          "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 34
+        },
+        {
+          "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 32
+        },
+        {
+          "MinAttenuationDb": 31,
           "SecondsSinceLastScan": 240,
           "TypicalAttenuationDb": 35
         },
@@ -1178,12 +1677,965 @@
         {
           "MinAttenuationDb": 31,
           "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 36
+          "TypicalAttenuationDb": 34
         },
         {
           "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 34
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 61,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 66
+        },
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 68
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 68
+        },
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 69
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 65
+        },
+        {
+          "MinAttenuationDb": 63,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 68
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 63
+        },
+        {
+          "MinAttenuationDb": 61,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 69
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 64,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 66
+        },
+        {
+          "MinAttenuationDb": 61,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 67
+        },
+        {
+          "MinAttenuationDb": 64,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 67
+        },
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 65
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626652800000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 27,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 31
+        },
+        {
+          "MinAttenuationDb": 27,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 28
+        },
+        {
+          "MinAttenuationDb": 27,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 30
+        },
+        {
+          "MinAttenuationDb": 26,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 28
+        },
+        {
+          "MinAttenuationDb": 27,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 29
+        },
+        {
+          "MinAttenuationDb": 26,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 29
+        },
+        {
+          "MinAttenuationDb": 26,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 28
+        },
+        {
+          "MinAttenuationDb": 26,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 29
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 59
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 61
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 69
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 72
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 74
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 65
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        },
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        },
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 44
+        },
+        {
+          "MinAttenuationDb": 45,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 47
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 66
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 65
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 64
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 68
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 63,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 68
+        },
+        {
+          "MinAttenuationDb": 60,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 67
+        },
+        {
+          "MinAttenuationDb": 61,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 67
+        },
+        {
+          "MinAttenuationDb": 61,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 72
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 47
+        },
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 44
+        },
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 49
+        },
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 44
+        },
+        {
+          "MinAttenuationDb": 46,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 49
+        },
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 47
+        },
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 49
+        },
+        {
+          "MinAttenuationDb": 46,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 51
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 180,
+          "TypicalAttenuationDb": 47
+        },
+        {
+          "MinAttenuationDb": 26,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 28
+        },
+        {
+          "MinAttenuationDb": 25,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 27
+        },
+        {
+          "MinAttenuationDb": 26,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 28
+        },
+        {
+          "MinAttenuationDb": 51,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 53
+        },
+        {
+          "MinAttenuationDb": 52,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 58
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 64
+        },
+        {
+          "MinAttenuationDb": 54,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 58
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 120,
+          "TypicalAttenuationDb": 63
+        },
+        {
+          "MinAttenuationDb": 55,
+          "SecondsSinceLastScan": 180,
+          "TypicalAttenuationDb": 56
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 63
+        },
+        {
+          "MinAttenuationDb": 63,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 68
+        },
+        {
+          "MinAttenuationDb": 64,
+          "SecondsSinceLastScan": 180,
+          "TypicalAttenuationDb": 69
+        },
+        {
+          "MinAttenuationDb": 46,
+          "SecondsSinceLastScan": 180,
+          "TypicalAttenuationDb": 48
+        },
+        {
+          "MinAttenuationDb": 51,
+          "SecondsSinceLastScan": 120,
+          "TypicalAttenuationDb": 55
+        },
+        {
+          "MinAttenuationDb": 54,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 60
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626652800000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 34,
           "SecondsSinceLastScan": 300,
           "TypicalAttenuationDb": 35
+        },
+        {
+          "MinAttenuationDb": 33,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 36
+        },
+        {
+          "MinAttenuationDb": 34,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 36
+        },
+        {
+          "MinAttenuationDb": 35,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 37
+        },
+        {
+          "MinAttenuationDb": 35,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 38
+        },
+        {
+          "MinAttenuationDb": 32,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 36
+        },
+        {
+          "MinAttenuationDb": 32,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 36
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 69
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 66
+        },
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 68
+        },
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 72
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 37,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 39
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 44
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 42
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 42
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 70
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 59
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        },
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 45
+        },
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        },
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 45
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 48,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 49
+        },
+        {
+          "MinAttenuationDb": 48,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 49
+        },
+        {
+          "MinAttenuationDb": 48,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 49
+        },
+        {
+          "MinAttenuationDb": 48,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 50
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 64
+        },
+        {
+          "MinAttenuationDb": 55,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 57
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 42
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 44
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 70
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 58
+        },
+        {
+          "MinAttenuationDb": 54,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 56
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 58
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 34
+        },
+        {
+          "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 180,
+          "TypicalAttenuationDb": 35
+        },
+        {
+          "MinAttenuationDb": 32,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 33
         },
         {
           "MinAttenuationDb": 32,
@@ -1193,13 +2645,625 @@
         {
           "MinAttenuationDb": 31,
           "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 35
+          "TypicalAttenuationDb": 33
+        },
+        {
+          "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 33
+        },
+        {
+          "MinAttenuationDb": 32,
+          "SecondsSinceLastScan": 180,
+          "TypicalAttenuationDb": 34
         }
       ]
     },
     {
       "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623110400000,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 34
+        },
+        {
+          "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 33
+        },
+        {
+          "MinAttenuationDb": 32,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 33
+        },
+        {
+          "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 35
+        },
+        {
+          "MinAttenuationDb": 32,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 36
+        },
+        {
+          "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 34
+        },
+        {
+          "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 33
+        },
+        {
+          "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 34
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 44
+        },
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 44
+        },
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 44
+        },
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 180,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 37,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 37,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 38
+        },
+        {
+          "MinAttenuationDb": 37,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 39
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 48,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 49
+        },
+        {
+          "MinAttenuationDb": 48,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 49
+        },
+        {
+          "MinAttenuationDb": 48,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 49
+        },
+        {
+          "MinAttenuationDb": 48,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 49
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 43,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 46
+        },
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 44
+        },
+        {
+          "MinAttenuationDb": 44,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 47
+        },
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 45
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 42
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 42
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 38
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 50
+        },
+        {
+          "MinAttenuationDb": 43,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 53
+        },
+        {
+          "MinAttenuationDb": 43,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 48
+        },
+        {
+          "MinAttenuationDb": 47,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 53
+        },
+        {
+          "MinAttenuationDb": 43,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 49
+        },
+        {
+          "MinAttenuationDb": 43,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 48
+        },
+        {
+          "MinAttenuationDb": 43,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 45
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 46,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 46
+        },
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 42
+        },
+        {
+          "MinAttenuationDb": 43,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 44
+        },
+        {
+          "MinAttenuationDb": 44,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 46
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 63,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 69
+        },
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 69
+        },
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 67
+        },
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 67
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 45
+        },
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 44
+        },
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 45
+        },
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 45
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 65
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 63
+        },
+        {
+          "MinAttenuationDb": 66,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 67
+        },
+        {
+          "MinAttenuationDb": 64,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 73
+        },
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 67
+        },
+        {
+          "MinAttenuationDb": 68,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 69
+        },
+        {
+          "MinAttenuationDb": 61,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 67
+        },
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 70
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 56,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 61
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
+        },
+        {
+          "MinAttenuationDb": 56,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 61
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 61
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
+        },
+        {
+          "MinAttenuationDb": 54,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 61
+        },
+        {
+          "MinAttenuationDb": 56,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 61
+        },
+        {
+          "MinAttenuationDb": 56,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 42
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
+        },
+        {
+          "MinAttenuationDb": 64,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 65
+        },
+        {
+          "MinAttenuationDb": 63,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 65
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 67
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 63,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 72
+        },
+        {
+          "MinAttenuationDb": 63,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 66
+        },
+        {
+          "MinAttenuationDb": 63,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 68
+        },
+        {
+          "MinAttenuationDb": 64,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 73
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 44
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 45
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 44
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 62
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 66
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 64
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 64
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
       "Infectiousness": 1,
       "ReportType": 1,
       "ScanInstances": [
@@ -1209,7774 +3273,7027 @@
           "TypicalAttenuationDb": 46
         },
         {
-          "MinAttenuationDb": 50,
+          "MinAttenuationDb": 39,
           "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 44
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 42
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 42
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 63
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 61
+        },
+        {
+          "MinAttenuationDb": 63,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 65
+        },
+        {
+          "MinAttenuationDb": 64,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 65
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 61
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 62
+        },
+        {
+          "MinAttenuationDb": 61,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 62
+        },
+        {
+          "MinAttenuationDb": 61,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 63
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 64
+        },
+        {
+          "MinAttenuationDb": 67,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 69
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 63
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 66
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 180,
+          "TypicalAttenuationDb": 64
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 62
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 180,
+          "TypicalAttenuationDb": 62
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 63
+        },
+        {
+          "MinAttenuationDb": 55,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 57
+        },
+        {
+          "MinAttenuationDb": 55,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 57
+        },
+        {
+          "MinAttenuationDb": 55,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 58
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 62
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 45,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 48
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 180,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 56,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 59
+        },
+        {
+          "MinAttenuationDb": 18,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 20
+        },
+        {
+          "MinAttenuationDb": 20,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 21
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 64,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 69
+        },
+        {
+          "MinAttenuationDb": 65,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 70
+        },
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 69
+        },
+        {
+          "MinAttenuationDb": 56,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 61
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 44
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 44
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 42
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 56,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 57
+        },
+        {
+          "MinAttenuationDb": 55,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 57
+        },
+        {
+          "MinAttenuationDb": 55,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 57
+        },
+        {
+          "MinAttenuationDb": 54,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 57
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 42
+        },
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 44
+        },
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        },
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 32
+        },
+        {
+          "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 34
+        },
+        {
+          "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 35
+        },
+        {
+          "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 34
+        },
+        {
+          "MinAttenuationDb": 30,
+          "SecondsSinceLastScan": 180,
+          "TypicalAttenuationDb": 33
+        },
+        {
+          "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 35
+        },
+        {
+          "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 33
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 44
+        },
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        },
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 44
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 42
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 61,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 73
+        },
+        {
+          "MinAttenuationDb": 61,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 70
+        },
+        {
+          "MinAttenuationDb": 61,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 67
+        },
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 72
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 61,
+          "SecondsSinceLastScan": 180,
+          "TypicalAttenuationDb": 67
+        },
+        {
+          "MinAttenuationDb": 51,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 54
+        },
+        {
+          "MinAttenuationDb": 51,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 54
+        },
+        {
+          "MinAttenuationDb": 48,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 52
+        },
+        {
+          "MinAttenuationDb": 66,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 69
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 59
+        },
+        {
+          "MinAttenuationDb": 61,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 61
+        },
+        {
+          "MinAttenuationDb": 61,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 62
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 72
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 63
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 66
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 65
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 39
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 65
+        },
+        {
+          "MinAttenuationDb": 60,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 64
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 63
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 63
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 61,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 66
+        },
+        {
+          "MinAttenuationDb": 61,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 65
+        },
+        {
+          "MinAttenuationDb": 61,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 64
+        },
+        {
+          "MinAttenuationDb": 55,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 58
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 45
+        },
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 52
+        },
+        {
+          "MinAttenuationDb": 43,
+          "SecondsSinceLastScan": 180,
+          "TypicalAttenuationDb": 52
+        },
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 46
+        },
+        {
+          "MinAttenuationDb": 43,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 50
+        },
+        {
+          "MinAttenuationDb": 44,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 46
+        },
+        {
+          "MinAttenuationDb": 43,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 47
+        },
+        {
+          "MinAttenuationDb": 44,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 49
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 59
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 59
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 61
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 65
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 64
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 61
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 180,
+          "TypicalAttenuationDb": 65
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 63
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 61
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 42
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 67,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 70
+        },
+        {
+          "MinAttenuationDb": 65,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 70
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 61
+        },
+        {
+          "MinAttenuationDb": 56,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 60
+        },
+        {
+          "MinAttenuationDb": 61,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 64
+        },
+        {
+          "MinAttenuationDb": 65,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 72
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 38
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 37,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 38
+        },
+        {
+          "MinAttenuationDb": 37,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 38
+        },
+        {
+          "MinAttenuationDb": 37,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 55,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 60
+        },
+        {
+          "MinAttenuationDb": 54,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 60
+        },
+        {
+          "MinAttenuationDb": 54,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 59
+        },
+        {
+          "MinAttenuationDb": 55,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 60
+        },
+        {
+          "MinAttenuationDb": 54,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 58
+        },
+        {
+          "MinAttenuationDb": 54,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 60
+        },
+        {
+          "MinAttenuationDb": 53,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 59
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 48
+        },
+        {
+          "MinAttenuationDb": 43,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 52
+        },
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 48
+        },
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 53
+        },
+        {
+          "MinAttenuationDb": 43,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 50
+        },
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 51
+        },
+        {
+          "MinAttenuationDb": 46,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 54
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 37,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 71
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 71
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 66
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 59
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626652800000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 66
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 68
+        },
+        {
+          "MinAttenuationDb": 60,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 64
+        },
+        {
+          "MinAttenuationDb": 55,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 64
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
+        },
+        {
+          "MinAttenuationDb": 61,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 63
+        },
+        {
+          "MinAttenuationDb": 60,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 61
+        },
+        {
+          "MinAttenuationDb": 61,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 66
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 42
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 42
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 62
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 61
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 62
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 64
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 45
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 42
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 45
+        },
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 44
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 44,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 52
+        },
+        {
+          "MinAttenuationDb": 44,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 47
+        },
+        {
+          "MinAttenuationDb": 43,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 46
+        },
+        {
+          "MinAttenuationDb": 46,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 49
+        },
+        {
+          "MinAttenuationDb": 45,
+          "SecondsSinceLastScan": 240,
           "TypicalAttenuationDb": 53
         },
         {
           "MinAttenuationDb": 44,
           "SecondsSinceLastScan": 300,
           "TypicalAttenuationDb": 51
+        },
+        {
+          "MinAttenuationDb": 43,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 49
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 53,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 57
+        },
+        {
+          "MinAttenuationDb": 55,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 60
+        },
+        {
+          "MinAttenuationDb": 55,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 57
+        },
+        {
+          "MinAttenuationDb": 55,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 58
+        },
+        {
+          "MinAttenuationDb": 54,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 58
+        },
+        {
+          "MinAttenuationDb": 55,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 60
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 55,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 61
+        },
+        {
+          "MinAttenuationDb": 55,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 61
+        },
+        {
+          "MinAttenuationDb": 54,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 58
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 61
+        },
+        {
+          "MinAttenuationDb": 55,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 60
+        },
+        {
+          "MinAttenuationDb": 55,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 58
+        },
+        {
+          "MinAttenuationDb": 51,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 57
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 62
+        },
+        {
+          "MinAttenuationDb": 55,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 56
+        },
+        {
+          "MinAttenuationDb": 55,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 57
+        },
+        {
+          "MinAttenuationDb": 56,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 59
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626652800000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 26,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 28
+        },
+        {
+          "MinAttenuationDb": 26,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 28
+        },
+        {
+          "MinAttenuationDb": 26,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 29
+        },
+        {
+          "MinAttenuationDb": 26,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 28
+        },
+        {
+          "MinAttenuationDb": 26,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 29
+        },
+        {
+          "MinAttenuationDb": 26,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 27
+        },
+        {
+          "MinAttenuationDb": 66,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 71
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 66,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 69
+        },
+        {
+          "MinAttenuationDb": 66,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 67
+        },
+        {
+          "MinAttenuationDb": 66,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 67
+        },
+        {
+          "MinAttenuationDb": 66,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 69
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 42
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 46
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 63,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 65
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 61
+        },
+        {
+          "MinAttenuationDb": 63,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 66
+        },
+        {
+          "MinAttenuationDb": 61,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 62
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 63
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 63
+        },
+        {
+          "MinAttenuationDb": 55,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 62
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 68
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 61
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 59
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 64
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 62
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 62
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 65
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 42
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 42
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 45
+        },
+        {
+          "MinAttenuationDb": 46,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 51
+        },
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 46
+        },
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 46
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 43,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 46
+        },
+        {
+          "MinAttenuationDb": 44,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 45
+        },
+        {
+          "MinAttenuationDb": 43,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 45
+        },
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 45
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 32
+        },
+        {
+          "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 33
+        },
+        {
+          "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 33
+        },
+        {
+          "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 34
+        },
+        {
+          "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 32
+        },
+        {
+          "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 34
+        },
+        {
+          "MinAttenuationDb": 32,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 35
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 62
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 64
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 65
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 63
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 44,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 47
+        },
+        {
+          "MinAttenuationDb": 44,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 45
+        },
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 44
+        },
+        {
+          "MinAttenuationDb": 43,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 44
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 42
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 42
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 52,
+          "SecondsSinceLastScan": 120,
+          "TypicalAttenuationDb": 54
+        },
+        {
+          "MinAttenuationDb": 52,
+          "SecondsSinceLastScan": 180,
+          "TypicalAttenuationDb": 62
+        },
+        {
+          "MinAttenuationDb": 47,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 52
+        },
+        {
+          "MinAttenuationDb": 49,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 55
+        },
+        {
+          "MinAttenuationDb": 48,
+          "SecondsSinceLastScan": 180,
+          "TypicalAttenuationDb": 56
+        },
+        {
+          "MinAttenuationDb": 21,
+          "SecondsSinceLastScan": 180,
+          "TypicalAttenuationDb": 23
+        },
+        {
+          "MinAttenuationDb": 29,
+          "SecondsSinceLastScan": 120,
+          "TypicalAttenuationDb": 34
+        },
+        {
+          "MinAttenuationDb": 51,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 61
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 66,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 69
+        },
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 66
+        },
+        {
+          "MinAttenuationDb": 64,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 69
+        },
+        {
+          "MinAttenuationDb": 64,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 66
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 55,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 57
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 58
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 59
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 59
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 59
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 59
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 48
+        },
+        {
+          "MinAttenuationDb": 46,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 52
+        },
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 50
+        },
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 47
+        },
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 50
+        },
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 48
+        },
+        {
+          "MinAttenuationDb": 47,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 55
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626652800000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 32,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 35
+        },
+        {
+          "MinAttenuationDb": 32,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 36
+        },
+        {
+          "MinAttenuationDb": 32,
+          "SecondsSinceLastScan": 180,
+          "TypicalAttenuationDb": 35
+        },
+        {
+          "MinAttenuationDb": 32,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 34
+        },
+        {
+          "MinAttenuationDb": 32,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 34
+        },
+        {
+          "MinAttenuationDb": 33,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 36
+        },
+        {
+          "MinAttenuationDb": 33,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 37
+        },
+        {
+          "MinAttenuationDb": 33,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 35
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 42
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 45
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 42
+        },
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 44
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 45
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626652800000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 61,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 66
+        },
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 65
+        },
+        {
+          "MinAttenuationDb": 63,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 65
+        },
+        {
+          "MinAttenuationDb": 66,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 71
+        },
+        {
+          "MinAttenuationDb": 66,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 78
+        },
+        {
+          "MinAttenuationDb": 60,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 65
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 44
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 60,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 63
+        },
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 66
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 68
+        },
+        {
+          "MinAttenuationDb": 65,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 70
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 61
+        },
+        {
+          "MinAttenuationDb": 56,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 58
+        },
+        {
+          "MinAttenuationDb": 55,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 58
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 62
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 42
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 45
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 44
+        },
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 42
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 44
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 64,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 69
+        },
+        {
+          "MinAttenuationDb": 64,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 67
+        },
+        {
+          "MinAttenuationDb": 64,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 69
+        },
+        {
+          "MinAttenuationDb": 64,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 68
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 63,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 67
+        },
+        {
+          "MinAttenuationDb": 63,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 67
+        },
+        {
+          "MinAttenuationDb": 63,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 66
+        },
+        {
+          "MinAttenuationDb": 64,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 65
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 37,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 37,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 64
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 64
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 59
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 68
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 66
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 68
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 64
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 65
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 42
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 54,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 56
+        },
+        {
+          "MinAttenuationDb": 48,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 48
+        },
+        {
+          "MinAttenuationDb": 47,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 48
+        },
+        {
+          "MinAttenuationDb": 49,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 51
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 54,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 59
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 62
+        },
+        {
+          "MinAttenuationDb": 63,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 65
+        },
+        {
+          "MinAttenuationDb": 63,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 66
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 54,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 59
+        },
+        {
+          "MinAttenuationDb": 55,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
+        },
+        {
+          "MinAttenuationDb": 55,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 58
+        },
+        {
+          "MinAttenuationDb": 55,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 59
+        },
+        {
+          "MinAttenuationDb": 54,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 56
+        },
+        {
+          "MinAttenuationDb": 54,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 57
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626652800000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 61,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 63
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 42
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 44
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 32,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 33
+        },
+        {
+          "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 35
+        },
+        {
+          "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 33
+        },
+        {
+          "MinAttenuationDb": 32,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 34
+        },
+        {
+          "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 33
+        },
+        {
+          "MinAttenuationDb": 32,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 34
+        },
+        {
+          "MinAttenuationDb": 32,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 35
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 65
+        },
+        {
+          "MinAttenuationDb": 63,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 65
+        },
+        {
+          "MinAttenuationDb": 63,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 66
+        },
+        {
+          "MinAttenuationDb": 63,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 66
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 61
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 66
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 69
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 64
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 61
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 61
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 42
+        },
+        {
+          "MinAttenuationDb": 35,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 38
+        },
+        {
+          "MinAttenuationDb": 34,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 37
+        },
+        {
+          "MinAttenuationDb": 35,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 38
+        },
+        {
+          "MinAttenuationDb": 35,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 35,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 38
+        },
+        {
+          "MinAttenuationDb": 36,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 63
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 62
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 64
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 62
+        },
+        {
+          "MinAttenuationDb": 67,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 67
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 64
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 62
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 69
+        },
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 69
+        },
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 68
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 68
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 61,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 68
+        },
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 72
+        },
+        {
+          "MinAttenuationDb": 61,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 65
+        },
+        {
+          "MinAttenuationDb": 61,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 67
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 61
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 58
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 61
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 59
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 61
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 61
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 59
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 59
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626652800000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 61
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 60
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 180,
+          "TypicalAttenuationDb": 61
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 59
+        },
+        {
+          "MinAttenuationDb": 56,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 59
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 59
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 180,
+          "TypicalAttenuationDb": 59
+        },
+        {
+          "MinAttenuationDb": 65,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 71
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 66,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 70
+        },
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 66
+        },
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 66
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 63
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        },
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 47
+        },
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 46
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 61
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 66
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 62
+        },
+        {
+          "MinAttenuationDb": 56,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 57
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
+        },
+        {
+          "MinAttenuationDb": 63,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 64
+        },
+        {
+          "MinAttenuationDb": 60,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 62
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 44
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 59
+        },
+        {
+          "MinAttenuationDb": 56,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 57
+        },
+        {
+          "MinAttenuationDb": 61,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 63
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 37,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 38
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 64
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 64
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 64
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 63
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 64,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 68
+        },
+        {
+          "MinAttenuationDb": 64,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 67
+        },
+        {
+          "MinAttenuationDb": 64,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 67
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 59
+        },
+        {
+          "MinAttenuationDb": 61,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 63
+        },
+        {
+          "MinAttenuationDb": 60,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 63
+        },
+        {
+          "MinAttenuationDb": 61,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 63
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 65
+        },
+        {
+          "MinAttenuationDb": 65,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 69
+        },
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 68
+        },
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 69
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 46,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 47
+        },
+        {
+          "MinAttenuationDb": 46,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 46
+        },
+        {
+          "MinAttenuationDb": 50,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 51
+        },
+        {
+          "MinAttenuationDb": 47,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 50
+        },
+        {
+          "MinAttenuationDb": 53,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 55
+        },
+        {
+          "MinAttenuationDb": 45,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 48
+        },
+        {
+          "MinAttenuationDb": 49,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 51
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 32,
+          "SecondsSinceLastScan": 180,
+          "TypicalAttenuationDb": 34
+        },
+        {
+          "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 33
+        },
+        {
+          "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 35
+        },
+        {
+          "MinAttenuationDb": 32,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 35
+        },
+        {
+          "MinAttenuationDb": 32,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 36
+        },
+        {
+          "MinAttenuationDb": 32,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 35
+        },
+        {
+          "MinAttenuationDb": 32,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 33
+        },
+        {
+          "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 33
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
+        },
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 65
+        },
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 66
+        },
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 68
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        },
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 48,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 50
+        },
+        {
+          "MinAttenuationDb": 49,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 51
+        },
+        {
+          "MinAttenuationDb": 48,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 50
+        },
+        {
+          "MinAttenuationDb": 49,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 50
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 65
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 62
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 65
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 65
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 65
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 62
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 62
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 45
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 55,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 59
         },
         {
           "MinAttenuationDb": 55,
           "SecondsSinceLastScan": 300,
           "TypicalAttenuationDb": 59
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 42,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 43
-        },
-        {
-          "MinAttenuationDb": 42,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 43
-        },
-        {
-          "MinAttenuationDb": 43,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 45
-        },
-        {
-          "MinAttenuationDb": 43,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 45
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622851200000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 31,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 31,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 37
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 34,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 35
-        },
-        {
-          "MinAttenuationDb": 34,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 35
-        },
-        {
-          "MinAttenuationDb": 33,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 33,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 35
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 34,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 36,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 38
-        },
-        {
-          "MinAttenuationDb": 36,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 41
-        },
-        {
-          "MinAttenuationDb": 44,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 49
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623110400000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 41,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 46
-        },
-        {
-          "MinAttenuationDb": 41,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 47
-        },
-        {
-          "MinAttenuationDb": 41,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 46
-        },
-        {
-          "MinAttenuationDb": 41,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 46
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622851200000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 20,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 21
-        },
-        {
-          "MinAttenuationDb": 19,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 21
-        },
-        {
-          "MinAttenuationDb": 20,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 22
-        },
-        {
-          "MinAttenuationDb": 18,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 21
-        },
-        {
-          "MinAttenuationDb": 19,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 21
-        },
-        {
-          "MinAttenuationDb": 20,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 21
-        },
-        {
-          "MinAttenuationDb": 19,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 21
-        },
-        {
-          "MinAttenuationDb": 19,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 21
-        },
-        {
-          "MinAttenuationDb": 19,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 21
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 44,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 49
-        },
-        {
-          "MinAttenuationDb": 41,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 43
-        },
-        {
-          "MinAttenuationDb": 41,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 42
-        },
-        {
-          "MinAttenuationDb": 39,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 43
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623110400000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 50,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 53
-        },
-        {
-          "MinAttenuationDb": 34,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 38
-        },
-        {
-          "MinAttenuationDb": 24,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 25
-        },
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 25
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 24
-        },
-        {
-          "MinAttenuationDb": 24,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 25
-        },
-        {
-          "MinAttenuationDb": 24,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 25
-        },
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 24
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 41,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 44
-        },
-        {
-          "MinAttenuationDb": 36,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 39
-        },
-        {
-          "MinAttenuationDb": 37,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 39
-        },
-        {
-          "MinAttenuationDb": 36,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 39
-        },
-        {
-          "MinAttenuationDb": 37,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 40
-        },
-        {
-          "MinAttenuationDb": 35,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 35
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 33,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 31,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 32
-        },
-        {
-          "MinAttenuationDb": 31,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 31
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622764800000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 22,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 24
-        },
-        {
-          "MinAttenuationDb": 22,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 24
-        },
-        {
-          "MinAttenuationDb": 21,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 24
-        },
-        {
-          "MinAttenuationDb": 22,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 23
-        },
-        {
-          "MinAttenuationDb": 19,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 24
-        },
-        {
-          "MinAttenuationDb": 21,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 24
-        },
-        {
-          "MinAttenuationDb": 22,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 24
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623110400000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 25
-        },
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 25
-        },
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 24
-        },
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 25
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622851200000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 35
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 35
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 31,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 31,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 31,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 31,
-          "SecondsSinceLastScan": 120,
-          "TypicalAttenuationDb": 33
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 44,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 49
-        },
-        {
-          "MinAttenuationDb": 44,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 49
-        },
-        {
-          "MinAttenuationDb": 44,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 49
-        },
-        {
-          "MinAttenuationDb": 44,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 50
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 24,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 27
-        },
-        {
-          "MinAttenuationDb": 24,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 27
-        },
-        {
-          "MinAttenuationDb": 31,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 33
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622851200000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 28,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 32
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 29
-        },
-        {
-          "MinAttenuationDb": 21,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 23
-        },
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 24
-        },
-        {
-          "MinAttenuationDb": 25,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 24
-        },
-        {
-          "MinAttenuationDb": 25,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 28
-        },
-        {
-          "MinAttenuationDb": 24,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 28
-        },
-        {
-          "MinAttenuationDb": 20,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 22
-        },
-        {
-          "MinAttenuationDb": 19,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 22
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 36,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 40
-        },
-        {
-          "MinAttenuationDb": 36,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 40
-        },
-        {
-          "MinAttenuationDb": 36,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 40
-        },
-        {
-          "MinAttenuationDb": 36,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 41
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622764800000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 37
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 34,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 34,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 42
-        },
-        {
-          "MinAttenuationDb": 28,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 32
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 33
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622764800000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 25
-        },
-        {
-          "MinAttenuationDb": 24,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 25
-        },
-        {
-          "MinAttenuationDb": 21,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 23
-        },
-        {
-          "MinAttenuationDb": 20,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 22
-        },
-        {
-          "MinAttenuationDb": 17,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 20
-        },
-        {
-          "MinAttenuationDb": 17,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 20
-        },
-        {
-          "MinAttenuationDb": 17,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 21
-        },
-        {
-          "MinAttenuationDb": 19,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 22
-        },
-        {
-          "MinAttenuationDb": 17,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 21
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 36,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 39
-        },
-        {
-          "MinAttenuationDb": 40,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 43
-        },
-        {
-          "MinAttenuationDb": 40,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 42
-        },
-        {
-          "MinAttenuationDb": 38,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 40
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622764800000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 35
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 36
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 33
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622764800000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 35
-        },
-        {
-          "MinAttenuationDb": 31,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 31,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 31,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 31,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 35
-        },
-        {
-          "MinAttenuationDb": 31,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 31,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 29
-        },
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 29
-        },
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 29
-        },
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 29
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 44,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 51
-        },
-        {
-          "MinAttenuationDb": 44,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 49
-        },
-        {
-          "MinAttenuationDb": 44,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 50
-        },
-        {
-          "MinAttenuationDb": 44,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 50
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 32
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 25,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 24,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 25
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622764800000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 45,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 47
-        },
-        {
-          "MinAttenuationDb": 43,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 46
-        },
-        {
-          "MinAttenuationDb": 45,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 52
-        },
-        {
-          "MinAttenuationDb": 46,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 52
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 36,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 40
-        },
-        {
-          "MinAttenuationDb": 33,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 35
-        },
-        {
-          "MinAttenuationDb": 34,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 39
-        },
-        {
-          "MinAttenuationDb": 34,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 38
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 35
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 34,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 39
-        },
-        {
-          "MinAttenuationDb": 33,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 39
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622764800000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 37
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 14,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 16
-        },
-        {
-          "MinAttenuationDb": 19,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 21
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 34,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 38
-        },
-        {
-          "MinAttenuationDb": 34,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 39
-        },
-        {
-          "MinAttenuationDb": 34,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 39
-        },
-        {
-          "MinAttenuationDb": 34,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 38
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622851200000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 37
         },
         {
-          "MinAttenuationDb": 32,
+          "MinAttenuationDb": 55,
           "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 37
+          "TypicalAttenuationDb": 58
         },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 36
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623110400000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 51,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 55
-        },
-        {
-          "MinAttenuationDb": 52,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 57
-        },
-        {
-          "MinAttenuationDb": 48,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 53
-        },
-        {
-          "MinAttenuationDb": 47,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 49
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623110400000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 24
-        },
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 25
-        },
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 25
-        },
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 24
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623110400000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 43,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 46
-        },
-        {
-          "MinAttenuationDb": 44,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 46
-        },
-        {
-          "MinAttenuationDb": 41,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 48
-        },
-        {
-          "MinAttenuationDb": 46,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 49
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623110400000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 36,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 39
-        },
-        {
-          "MinAttenuationDb": 40,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 45
-        },
-        {
-          "MinAttenuationDb": 40,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 41
-        },
-        {
-          "MinAttenuationDb": 43,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 44
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623110400000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 41,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 47
-        },
-        {
-          "MinAttenuationDb": 41,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 47
-        },
-        {
-          "MinAttenuationDb": 41,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 45
-        },
-        {
-          "MinAttenuationDb": 41,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 46
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623110400000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
         {
-          "MinAttenuationDb": 52,
+          "MinAttenuationDb": 58,
           "SecondsSinceLastScan": 300,
           "TypicalAttenuationDb": 59
         },
         {
-          "MinAttenuationDb": 52,
+          "MinAttenuationDb": 55,
+          "SecondsSinceLastScan": 180,
+          "TypicalAttenuationDb": 58
+        },
+        {
+          "MinAttenuationDb": 55,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 60
+        },
+        {
+          "MinAttenuationDb": 55,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 60
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 58,
           "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 59
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 59
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 43,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 52
+        },
+        {
+          "MinAttenuationDb": 43,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 55
+        },
+        {
+          "MinAttenuationDb": 44,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 50
+        },
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 46
+        },
+        {
+          "MinAttenuationDb": 46,
+          "SecondsSinceLastScan": 240,
           "TypicalAttenuationDb": 54
         },
         {
-          "MinAttenuationDb": 51,
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 50
+        },
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 48
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
+        },
+        {
+          "MinAttenuationDb": 56,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 59
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 42
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 35,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 33,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 36
+        },
+        {
+          "MinAttenuationDb": 35,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 35,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 32,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 33
+        },
+        {
+          "MinAttenuationDb": 32,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 34
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 44
+        },
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 42
+        },
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 42
+        },
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 61,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 69
+        },
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 71
+        },
+        {
+          "MinAttenuationDb": 61,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 67
+        },
+        {
+          "MinAttenuationDb": 61,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 67
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 63,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 66
+        },
+        {
+          "MinAttenuationDb": 67,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 68
+        },
+        {
+          "MinAttenuationDb": 63,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 66
+        },
+        {
+          "MinAttenuationDb": 63,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 65
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 42
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 42
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 62
+        },
+        {
+          "MinAttenuationDb": 56,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 62
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 58
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 40
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 63
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 62
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 63
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 63
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 50
+        },
+        {
+          "MinAttenuationDb": 33,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 38
+        },
+        {
+          "MinAttenuationDb": 33,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 34
+        },
+        {
+          "MinAttenuationDb": 55,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 62
+        },
+        {
+          "MinAttenuationDb": 28,
+          "SecondsSinceLastScan": 120,
+          "TypicalAttenuationDb": 30
+        },
+        {
+          "MinAttenuationDb": 29,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 30
+        },
+        {
+          "MinAttenuationDb": 29,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 30
+        },
+        {
+          "MinAttenuationDb": 30,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 31
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 64
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 62
+        },
+        {
+          "MinAttenuationDb": 64,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 66
+        },
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 68
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 44
+        },
+        {
+          "MinAttenuationDb": 48,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 51
+        },
+        {
+          "MinAttenuationDb": 49,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 53
+        },
+        {
+          "MinAttenuationDb": 46,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 46
+        },
+        {
+          "MinAttenuationDb": 46,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 47
+        },
+        {
+          "MinAttenuationDb": 46,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 47
+        },
+        {
+          "MinAttenuationDb": 46,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 47
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        },
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        },
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 44
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 65
+        },
+        {
+          "MinAttenuationDb": 69,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 74
+        },
+        {
+          "MinAttenuationDb": 64,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 66
+        },
+        {
+          "MinAttenuationDb": 69,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 72
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 46
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 42
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        },
+        {
+          "MinAttenuationDb": 43,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 45
+        },
+        {
+          "MinAttenuationDb": 43,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 46
+        },
+        {
+          "MinAttenuationDb": 43,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 46
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 61
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 65
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 64
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 65
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626652800000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 63,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 64
+        },
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 180,
+          "TypicalAttenuationDb": 64
+        },
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 180,
+          "TypicalAttenuationDb": 63
+        },
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 66
+        },
+        {
+          "MinAttenuationDb": 64,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 67
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 61
+        },
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 69
+        },
+        {
+          "MinAttenuationDb": 60,
+          "SecondsSinceLastScan": 180,
+          "TypicalAttenuationDb": 66
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 49
+        },
+        {
+          "MinAttenuationDb": 43,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 49
+        },
+        {
+          "MinAttenuationDb": 43,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 49
+        },
+        {
+          "MinAttenuationDb": 46,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 49
+        },
+        {
+          "MinAttenuationDb": 44,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 50
+        },
+        {
+          "MinAttenuationDb": 46,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 48
+        },
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 180,
+          "TypicalAttenuationDb": 48
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 64
+        },
+        {
+          "MinAttenuationDb": 66,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 78
+        },
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 70
+        },
+        {
+          "MinAttenuationDb": 65,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 66
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 63,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 68
+        },
+        {
+          "MinAttenuationDb": 64,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 66
+        },
+        {
+          "MinAttenuationDb": 65,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 68
+        },
+        {
+          "MinAttenuationDb": 64,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 71
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 64
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
+        },
+        {
+          "MinAttenuationDb": 63,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 65
+        },
+        {
+          "MinAttenuationDb": 63,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 66
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 35
+        },
+        {
+          "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 34
+        },
+        {
+          "MinAttenuationDb": 32,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 33
+        },
+        {
+          "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 34
+        },
+        {
+          "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 36
+        },
+        {
+          "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 35
+        },
+        {
+          "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 34
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 64
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 64
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 66
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 65
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
+        },
+        {
+          "MinAttenuationDb": 60,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 61
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 59
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 59
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 32,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 35
+        },
+        {
+          "MinAttenuationDb": 35,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 38
+        },
+        {
+          "MinAttenuationDb": 33,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 34
+        },
+        {
+          "MinAttenuationDb": 30,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 31
+        },
+        {
+          "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 33
+        },
+        {
+          "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 34
+        },
+        {
+          "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 34
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 61
+        },
+        {
+          "MinAttenuationDb": 61,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 65
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 62
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 61
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 44
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 42
+        },
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 45
+        },
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 44
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 64
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 64
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 66
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 63
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 64,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 65
+        },
+        {
+          "MinAttenuationDb": 61,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 65
+        },
+        {
+          "MinAttenuationDb": 64,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 66
+        },
+        {
+          "MinAttenuationDb": 61,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 63
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 62
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 63
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 62
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 61
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626652800000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 30,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 32
+        },
+        {
+          "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 36
+        },
+        {
+          "MinAttenuationDb": 34,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 38
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 44
+        },
+        {
+          "MinAttenuationDb": 29,
+          "SecondsSinceLastScan": 180,
+          "TypicalAttenuationDb": 32
+        },
+        {
+          "MinAttenuationDb": 27,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 30
+        },
+        {
+          "MinAttenuationDb": 27,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 29
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 44
+        },
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        },
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 44
+        },
+        {
+          "MinAttenuationDb": 50,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 52
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 37,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 35,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 38
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 37,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 35,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 38
+        },
+        {
+          "MinAttenuationDb": 37,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 38
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 42
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 60,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 62
+        },
+        {
+          "MinAttenuationDb": 60,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 62
+        },
+        {
+          "MinAttenuationDb": 60,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 63
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 61
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 45
+        },
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 42
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 37,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        },
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 42
+        },
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        },
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 44
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 37,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 37,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 37,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 42
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 44
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 42
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 37,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 38
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 60,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 69
+        },
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 63
+        },
+        {
+          "MinAttenuationDb": 61,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 63
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 35
+        },
+        {
+          "MinAttenuationDb": 32,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 35
+        },
+        {
+          "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 35
+        },
+        {
+          "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 35
+        },
+        {
+          "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 34
+        },
+        {
+          "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 32
+        },
+        {
+          "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 35
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626652800000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 32,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 36
+        },
+        {
+          "MinAttenuationDb": 32,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 34
+        },
+        {
+          "MinAttenuationDb": 32,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 34
+        },
+        {
+          "MinAttenuationDb": 32,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 35
+        },
+        {
+          "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 35
+        },
+        {
+          "MinAttenuationDb": 32,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 36
+        },
+        {
+          "MinAttenuationDb": 32,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 35
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 42
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 56,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 59
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 42
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 37,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 38
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 38
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 35
+        },
+        {
+          "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 34
+        },
+        {
+          "MinAttenuationDb": 32,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 35
+        },
+        {
+          "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 34
+        },
+        {
+          "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 34
+        },
+        {
+          "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 32
+        },
+        {
+          "MinAttenuationDb": 31,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 33
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 63
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 65
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 63
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 65
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 46,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 54
+        },
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 47
+        },
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 46
+        },
+        {
+          "MinAttenuationDb": 46,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 50
+        },
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 49
+        },
+        {
+          "MinAttenuationDb": 43,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 52
+        },
+        {
+          "MinAttenuationDb": 43,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 51
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 48,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 50
+        },
+        {
+          "MinAttenuationDb": 48,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 49
+        },
+        {
+          "MinAttenuationDb": 48,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 49
+        },
+        {
+          "MinAttenuationDb": 49,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 50
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 67
+        },
+        {
+          "MinAttenuationDb": 61,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 65
+        },
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 66
+        },
+        {
+          "MinAttenuationDb": 61,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 62
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 61,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 63
+        },
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 69
+        },
+        {
+          "MinAttenuationDb": 67,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 71
+        },
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 67
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 20,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 21
+        },
+        {
+          "MinAttenuationDb": 19,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 20
+        },
+        {
+          "MinAttenuationDb": 19,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 20
+        },
+        {
+          "MinAttenuationDb": 18,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 20
+        },
+        {
+          "MinAttenuationDb": 19,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 20
+        },
+        {
+          "MinAttenuationDb": 47,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 52
+        },
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 120,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 42
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 37,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 43,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 45
+        },
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 42
+        },
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 42
+        },
+        {
+          "MinAttenuationDb": 43,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 46
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 63,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 69
+        },
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 66
+        },
+        {
+          "MinAttenuationDb": 63,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 67
+        },
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 67
+        },
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 67
+        },
+        {
+          "MinAttenuationDb": 61,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 68
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 66
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 56,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 64
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 64
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 62
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 63
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 44
+        },
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        },
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 47
+        },
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 45
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 65,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 66
+        },
+        {
+          "MinAttenuationDb": 63,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 69
+        },
+        {
+          "MinAttenuationDb": 60,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 66
+        },
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 67
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        },
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        },
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 42
+        },
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 59
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626652800000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 32,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 35
+        },
+        {
+          "MinAttenuationDb": 33,
+          "SecondsSinceLastScan": 180,
+          "TypicalAttenuationDb": 34
+        },
+        {
+          "MinAttenuationDb": 33,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 37
+        },
+        {
+          "MinAttenuationDb": 34,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 37
+        },
+        {
+          "MinAttenuationDb": 37,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 38
+        },
+        {
+          "MinAttenuationDb": 34,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 36
+        },
+        {
+          "MinAttenuationDb": 33,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 37
+        },
+        {
+          "MinAttenuationDb": 33,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 35
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 180,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 37,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 38
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 39
+        },
+        {
+          "MinAttenuationDb": 37,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 38
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 39
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 69,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 72
+        },
+        {
+          "MinAttenuationDb": 65,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 70
+        },
+        {
+          "MinAttenuationDb": 65,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 65
+        },
+        {
+          "MinAttenuationDb": 66,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 69
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 42
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 59
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 59
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 59
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 54,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
+        },
+        {
+          "MinAttenuationDb": 54,
           "SecondsSinceLastScan": 300,
           "TypicalAttenuationDb": 57
         },
         {
-          "MinAttenuationDb": 50,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 53
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 12,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 14
-        },
-        {
-          "MinAttenuationDb": 13,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 14
-        },
-        {
-          "MinAttenuationDb": 13,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 14
-        },
-        {
-          "MinAttenuationDb": 12,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 14
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 43,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 47
-        },
-        {
-          "MinAttenuationDb": 43,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 46
-        },
-        {
-          "MinAttenuationDb": 45,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 49
-        },
-        {
-          "MinAttenuationDb": 44,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 46
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622764800000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 31,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 37
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 29
-        },
-        {
-          "MinAttenuationDb": 24,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 27
-        },
-        {
-          "MinAttenuationDb": 24,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 26
-        },
-        {
-          "MinAttenuationDb": 24,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 27
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 34,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 35
-        },
-        {
-          "MinAttenuationDb": 36,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 38
-        },
-        {
-          "MinAttenuationDb": 39,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 41
-        },
-        {
-          "MinAttenuationDb": 35,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 36,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 40
-        },
-        {
-          "MinAttenuationDb": 37,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 39
-        },
-        {
-          "MinAttenuationDb": 37,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 40
-        },
-        {
-          "MinAttenuationDb": 39,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 41
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623110400000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 42,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 51
-        },
-        {
-          "MinAttenuationDb": 42,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 52
-        },
-        {
-          "MinAttenuationDb": 44,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 54
-        },
-        {
-          "MinAttenuationDb": 42,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 52
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 16,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 18
-        },
-        {
-          "MinAttenuationDb": 18,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 20
-        },
-        {
-          "MinAttenuationDb": 15,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 16
-        },
-        {
-          "MinAttenuationDb": 13,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 14
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 34,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 39
-        },
-        {
-          "MinAttenuationDb": 35,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 39
-        },
-        {
-          "MinAttenuationDb": 35,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 33,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 38
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 41,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 43
-        },
-        {
-          "MinAttenuationDb": 40,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 42
-        },
-        {
-          "MinAttenuationDb": 41,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 43
-        },
-        {
-          "MinAttenuationDb": 40,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 43
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622851200000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 20,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 22
-        },
-        {
-          "MinAttenuationDb": 20,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 22
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 25,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 27
-        },
-        {
-          "MinAttenuationDb": 28,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 31,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 22,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 25
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 44,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 46
-        },
-        {
-          "MinAttenuationDb": 43,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 45
-        },
-        {
-          "MinAttenuationDb": 42,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 46
-        },
-        {
-          "MinAttenuationDb": 46,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 52
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 36,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 36,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 38
-        },
-        {
-          "MinAttenuationDb": 46,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 50
-        },
-        {
-          "MinAttenuationDb": 47,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 51
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 39,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 52
-        },
-        {
-          "MinAttenuationDb": 39,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 46
-        },
-        {
-          "MinAttenuationDb": 42,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 47
-        },
-        {
-          "MinAttenuationDb": 46,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 55
-        },
-        {
-          "MinAttenuationDb": 43,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 47
-        },
-        {
-          "MinAttenuationDb": 42,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 43
-        },
-        {
-          "MinAttenuationDb": 41,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 46
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623110400000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 25
-        },
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 25
-        },
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 24
-        },
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 24
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622851200000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 32
-        },
-        {
-          "MinAttenuationDb": 31,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 37
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 48,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 52
-        },
-        {
-          "MinAttenuationDb": 48,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 52
-        },
-        {
-          "MinAttenuationDb": 48,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 52
-        },
-        {
-          "MinAttenuationDb": 48,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 51
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622851200000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 19,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 21
-        },
-        {
-          "MinAttenuationDb": 20,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 22
-        },
-        {
-          "MinAttenuationDb": 19,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 21
-        },
-        {
-          "MinAttenuationDb": 19,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 21
-        },
-        {
-          "MinAttenuationDb": 17,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 20
-        },
-        {
-          "MinAttenuationDb": 17,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 20
-        },
-        {
-          "MinAttenuationDb": 17,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 19
-        },
-        {
-          "MinAttenuationDb": 16,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 19
-        },
-        {
-          "MinAttenuationDb": 17,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 20
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 48,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 52
-        },
-        {
-          "MinAttenuationDb": 47,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 52
-        },
-        {
-          "MinAttenuationDb": 48,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 52
-        },
-        {
-          "MinAttenuationDb": 47,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 51
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 29
-        },
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 29
-        },
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 29
-        },
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 29
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 43,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 45
-        },
-        {
-          "MinAttenuationDb": 39,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 42
-        },
-        {
-          "MinAttenuationDb": 48,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 49
-        },
-        {
-          "MinAttenuationDb": 45,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 53
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 39,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 42
-        },
-        {
-          "MinAttenuationDb": 39,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 46
-        },
-        {
-          "MinAttenuationDb": 40,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 46
-        },
-        {
-          "MinAttenuationDb": 44,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 53
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 34,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 34,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 35,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 35,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 33,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 33,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 33,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 35
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622764800000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 22,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 24
-        },
-        {
-          "MinAttenuationDb": 22,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 25
-        },
-        {
-          "MinAttenuationDb": 22,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 24
-        },
-        {
-          "MinAttenuationDb": 22,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 24
-        },
-        {
-          "MinAttenuationDb": 22,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 24
-        },
-        {
-          "MinAttenuationDb": 22,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 24
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 48,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 52
-        },
-        {
-          "MinAttenuationDb": 48,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 52
-        },
-        {
-          "MinAttenuationDb": 48,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 53
-        },
-        {
-          "MinAttenuationDb": 48,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 52
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622851200000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 31,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 37
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622851200000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 16,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 19
-        },
-        {
-          "MinAttenuationDb": 17,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 19
-        },
-        {
-          "MinAttenuationDb": 16,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 18
-        },
-        {
-          "MinAttenuationDb": 16,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 19
-        },
-        {
-          "MinAttenuationDb": 17,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 21
-        },
-        {
-          "MinAttenuationDb": 18,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 21
-        },
-        {
-          "MinAttenuationDb": 17,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 20
-        },
-        {
-          "MinAttenuationDb": 14,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 16
-        },
-        {
-          "MinAttenuationDb": 13,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 16
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 35,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 35,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 35,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 35,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622851200000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 16,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 19
-        },
-        {
-          "MinAttenuationDb": 16,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 19
-        },
-        {
-          "MinAttenuationDb": 16,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 19
-        },
-        {
-          "MinAttenuationDb": 16,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 19
-        },
-        {
-          "MinAttenuationDb": 16,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 19
-        },
-        {
-          "MinAttenuationDb": 16,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 19
-        },
-        {
-          "MinAttenuationDb": 16,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 18
-        },
-        {
-          "MinAttenuationDb": 16,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 18
-        },
-        {
-          "MinAttenuationDb": 16,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 18
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622851200000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 28,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 28,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 33
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 16,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 18
-        },
-        {
-          "MinAttenuationDb": 16,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 17
-        },
-        {
-          "MinAttenuationDb": 12,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 14
-        },
-        {
-          "MinAttenuationDb": 13,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 14
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 48,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 53
-        },
-        {
-          "MinAttenuationDb": 45,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 52
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623110400000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 42,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 53
-        },
-        {
-          "MinAttenuationDb": 42,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 52
-        },
-        {
-          "MinAttenuationDb": 42,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 51
-        },
-        {
-          "MinAttenuationDb": 42,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 52
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622851200000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 36
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 28,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 30
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 13,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 15
-        },
-        {
-          "MinAttenuationDb": 13,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 15
-        },
-        {
-          "MinAttenuationDb": 16,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 17
-        },
-        {
-          "MinAttenuationDb": 19,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 21
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622851200000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 14,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 15
-        },
-        {
-          "MinAttenuationDb": 14,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 15
-        },
-        {
-          "MinAttenuationDb": 13,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 15
-        },
-        {
-          "MinAttenuationDb": 16,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 17
-        },
-        {
-          "MinAttenuationDb": 14,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 15
-        },
-        {
-          "MinAttenuationDb": 35,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 39
-        },
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 29
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623110400000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 24
-        },
-        {
-          "MinAttenuationDb": 25,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 26
-        },
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 24
-        },
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 25
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 34,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 35
-        },
-        {
-          "MinAttenuationDb": 33,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 33,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 34
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 40,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 43
-        },
-        {
-          "MinAttenuationDb": 41,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 43
-        },
-        {
-          "MinAttenuationDb": 40,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 43
-        },
-        {
-          "MinAttenuationDb": 40,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 43
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623110400000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 22,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 23
-        },
-        {
-          "MinAttenuationDb": 20,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 22
-        },
-        {
-          "MinAttenuationDb": 20,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 21
-        },
-        {
-          "MinAttenuationDb": 20,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 21
-        },
-        {
-          "MinAttenuationDb": 18,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 21
-        },
-        {
-          "MinAttenuationDb": 18,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 20
-        },
-        {
-          "MinAttenuationDb": 25,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 27
-        },
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 33
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 31
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 29
-        },
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 29
-        },
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 29
-        },
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 29
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 36,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 40
-        },
-        {
-          "MinAttenuationDb": 36,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 42
-        },
-        {
-          "MinAttenuationDb": 39,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 47
-        },
-        {
-          "MinAttenuationDb": 40,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 44
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 28,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 28,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 28,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 18,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 21
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622851200000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 35
-        },
-        {
-          "MinAttenuationDb": 31,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 31,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 31,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 31,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 31,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 31,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 35
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 31
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 31
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 25
-        },
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 26
-        },
-        {
-          "MinAttenuationDb": 18,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 20
-        },
-        {
-          "MinAttenuationDb": 22,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 23
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 28
-        },
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 29
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 29
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 29
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623110400000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 22,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 29
-        },
-        {
-          "MinAttenuationDb": 21,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 23
-        },
-        {
-          "MinAttenuationDb": 20,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 22
-        },
-        {
-          "MinAttenuationDb": 21,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 26
-        },
-        {
-          "MinAttenuationDb": 19,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 21
-        },
-        {
-          "MinAttenuationDb": 19,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 21
-        },
-        {
-          "MinAttenuationDb": 20,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 21
-        },
-        {
-          "MinAttenuationDb": 19,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 20
-        },
-        {
-          "MinAttenuationDb": 17,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 18
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 18,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 20
-        },
-        {
-          "MinAttenuationDb": 18,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 20
-        },
-        {
-          "MinAttenuationDb": 18,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 20
-        },
-        {
-          "MinAttenuationDb": 18,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 20
-        },
-        {
-          "MinAttenuationDb": 18,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 20
-        },
-        {
-          "MinAttenuationDb": 18,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 20
-        },
-        {
-          "MinAttenuationDb": 18,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 20
-        },
-        {
-          "MinAttenuationDb": 18,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 20
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623110400000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 48,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 51
-        },
-        {
-          "MinAttenuationDb": 47,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 52
-        },
-        {
-          "MinAttenuationDb": 48,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 53
-        },
-        {
-          "MinAttenuationDb": 48,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 52
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 39,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 43
-        },
-        {
-          "MinAttenuationDb": 34,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 34,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 35
-        },
-        {
-          "MinAttenuationDb": 31,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 32
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623110400000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 43,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 48
-        },
-        {
-          "MinAttenuationDb": 47,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 52
-        },
-        {
-          "MinAttenuationDb": 45,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 47
-        },
-        {
-          "MinAttenuationDb": 47,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 51
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 31,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 32
-        },
-        {
-          "MinAttenuationDb": 36,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 44
-        },
-        {
-          "MinAttenuationDb": 37,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 39
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622764800000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 25
-        },
-        {
-          "MinAttenuationDb": 20,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 24
-        },
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 25
-        },
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 24
-        },
-        {
-          "MinAttenuationDb": 22,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 24
-        },
-        {
-          "MinAttenuationDb": 21,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 24
-        },
-        {
-          "MinAttenuationDb": 21,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 24
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 43,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 45
-        },
-        {
-          "MinAttenuationDb": 43,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 45
-        },
-        {
-          "MinAttenuationDb": 43,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 45
-        },
-        {
-          "MinAttenuationDb": 43,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 45
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622851200000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 34,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 35
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 36
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 28,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 30
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 50,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 54
-        },
-        {
-          "MinAttenuationDb": 41,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 43
-        },
-        {
-          "MinAttenuationDb": 41,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 43
-        },
-        {
-          "MinAttenuationDb": 41,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 43
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623110400000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 29
-        },
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 29
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 29
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 29
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622764800000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 25
-        },
-        {
-          "MinAttenuationDb": 22,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 24
-        },
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 25
-        },
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 25
-        },
-        {
-          "MinAttenuationDb": 19,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 24
-        },
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 25
-        },
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 25
-        },
-        {
-          "MinAttenuationDb": 21,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 24
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 32
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 36,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 42
-        },
-        {
-          "MinAttenuationDb": 38,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 44
-        },
-        {
-          "MinAttenuationDb": 39,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 45
-        },
-        {
-          "MinAttenuationDb": 39,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 46
-        },
-        {
-          "MinAttenuationDb": 43,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 47
-        },
-        {
-          "MinAttenuationDb": 35,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 38,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 43
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 33
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 36,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 41
-        },
-        {
-          "MinAttenuationDb": 36,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 40
-        },
-        {
-          "MinAttenuationDb": 36,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 40
-        },
-        {
-          "MinAttenuationDb": 36,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 39
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622851200000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 28,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 28,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 28,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 28,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 28,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 32
-        },
-        {
-          "MinAttenuationDb": 28,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 31
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 44,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 50
-        },
-        {
-          "MinAttenuationDb": 45,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 51
-        },
-        {
-          "MinAttenuationDb": 44,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 49
-        },
-        {
-          "MinAttenuationDb": 44,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 49
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 25
-        },
-        {
-          "MinAttenuationDb": 21,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 23
-        },
-        {
-          "MinAttenuationDb": 21,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 23
-        },
-        {
-          "MinAttenuationDb": 19,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 21
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622851200000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 15,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 16
-        },
-        {
-          "MinAttenuationDb": 14,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 15
-        },
-        {
-          "MinAttenuationDb": 13,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 15
-        },
-        {
-          "MinAttenuationDb": 14,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 15
-        },
-        {
-          "MinAttenuationDb": 13,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 15
-        },
-        {
-          "MinAttenuationDb": 14,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 15
-        },
-        {
-          "MinAttenuationDb": 13,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 15
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622851200000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 37
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 34,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 38
-        },
-        {
-          "MinAttenuationDb": 34,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 39
-        },
-        {
-          "MinAttenuationDb": 34,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 38
-        },
-        {
-          "MinAttenuationDb": 34,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 39
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622851200000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 31,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 36
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 33
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 39,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 47
-        },
-        {
-          "MinAttenuationDb": 40,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 48
-        },
-        {
-          "MinAttenuationDb": 40,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 47
-        },
-        {
-          "MinAttenuationDb": 40,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 47
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 28,
+          "MinAttenuationDb": 53,
           "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 30
+          "TypicalAttenuationDb": 58
         },
         {
-          "MinAttenuationDb": 32,
+          "MinAttenuationDb": 51,
           "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 35
+          "TypicalAttenuationDb": 57
         },
         {
-          "MinAttenuationDb": 31,
+          "MinAttenuationDb": 51,
           "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 34
+          "TypicalAttenuationDb": 58
         },
         {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 46,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 52
-        },
-        {
-          "MinAttenuationDb": 46,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 52
-        },
-        {
-          "MinAttenuationDb": 46,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 51
-        },
-        {
-          "MinAttenuationDb": 46,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 54
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 28
-        },
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 29
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 28
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 21,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 24
-        },
-        {
-          "MinAttenuationDb": 25,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 27
-        },
-        {
-          "MinAttenuationDb": 19,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 21
-        },
-        {
-          "MinAttenuationDb": 18,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 20
-        },
-        {
-          "MinAttenuationDb": 18,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 20
-        },
-        {
-          "MinAttenuationDb": 18,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 20
-        },
-        {
-          "MinAttenuationDb": 18,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 20
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 43,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 45
-        },
-        {
-          "MinAttenuationDb": 38,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 40
-        },
-        {
-          "MinAttenuationDb": 39,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 41
-        },
-        {
-          "MinAttenuationDb": 37,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 38
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 30,
+          "MinAttenuationDb": 55,
           "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 33
+          "TypicalAttenuationDb": 60
         },
         {
-          "MinAttenuationDb": 30,
+          "MinAttenuationDb": 55,
           "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 33
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 43,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 45
-        },
-        {
-          "MinAttenuationDb": 38,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 42
-        },
-        {
-          "MinAttenuationDb": 39,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 42
-        },
-        {
-          "MinAttenuationDb": 41,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 42
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 34,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 38
-        },
-        {
-          "MinAttenuationDb": 34,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 38
-        },
-        {
-          "MinAttenuationDb": 34,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 38
-        },
-        {
-          "MinAttenuationDb": 31,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 44,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 46
-        },
-        {
-          "MinAttenuationDb": 46,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 48
-        },
-        {
-          "MinAttenuationDb": 43,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 45
-        },
-        {
-          "MinAttenuationDb": 44,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 47
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 29
-        },
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 29
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 29
-        },
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 29
+          "TypicalAttenuationDb": 60
         }
       ]
     },
     {
       "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
+      "DateMillisSinceEpoch": 1626307200000,
       "Infectiousness": 1,
       "ReportType": 1,
       "ScanInstances": [
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 31
-        },
         {
-          "MinAttenuationDb": 28,
+          "MinAttenuationDb": 52,
           "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 30
+          "TypicalAttenuationDb": 59
         },
         {
-          "MinAttenuationDb": 29,
+          "MinAttenuationDb": 53,
           "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 36,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 43
-        },
-        {
-          "MinAttenuationDb": 28,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 43,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 51
-        },
-        {
-          "MinAttenuationDb": 39,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 41
-        },
-        {
-          "MinAttenuationDb": 39,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 41
+          "TypicalAttenuationDb": 56
         },
-        {
-          "MinAttenuationDb": 39,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 41
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622851200000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
         {
-          "MinAttenuationDb": 32,
+          "MinAttenuationDb": 54,
           "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 35
+          "TypicalAttenuationDb": 58
         },
         {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 30,
+          "MinAttenuationDb": 53,
           "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 32
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 36
+          "TypicalAttenuationDb": 58
         },
         {
-          "MinAttenuationDb": 27,
+          "MinAttenuationDb": 55,
           "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 31
+          "TypicalAttenuationDb": 56
         },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 18,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 21
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
         {
-          "MinAttenuationDb": 50,
+          "MinAttenuationDb": 54,
           "SecondsSinceLastScan": 300,
           "TypicalAttenuationDb": 55
-        },
-        {
-          "MinAttenuationDb": 47,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 52
-        },
-        {
-          "MinAttenuationDb": 50,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 55
-        },
-        {
-          "MinAttenuationDb": 48,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 51
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623110400000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 29
-        },
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 29
-        },
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 29
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 29
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623110400000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 42,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 50
-        },
-        {
-          "MinAttenuationDb": 42,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 51
-        },
-        {
-          "MinAttenuationDb": 42,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 53
-        },
-        {
-          "MinAttenuationDb": 42,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 48
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 47,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 52
-        },
-        {
-          "MinAttenuationDb": 48,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 52
-        },
-        {
-          "MinAttenuationDb": 47,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 51
-        },
-        {
-          "MinAttenuationDb": 45,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 52
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 41,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 43
-        },
-        {
-          "MinAttenuationDb": 41,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 43
-        },
-        {
-          "MinAttenuationDb": 40,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 43
-        },
-        {
-          "MinAttenuationDb": 41,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 43
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 33,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 33,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 33,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 33,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 35
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 28,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 35,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 36,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 35,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 35,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 28,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 41,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 47
-        },
-        {
-          "MinAttenuationDb": 35,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 38
-        },
-        {
-          "MinAttenuationDb": 41,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 47
-        },
-        {
-          "MinAttenuationDb": 39,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 42
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 43,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 45
-        },
-        {
-          "MinAttenuationDb": 43,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 45
-        },
-        {
-          "MinAttenuationDb": 43,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 45
-        },
-        {
-          "MinAttenuationDb": 43,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 45
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 24
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 28
-        },
-        {
-          "MinAttenuationDb": 28,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 36,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 39
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622764800000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 36
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 39,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 41
-        },
-        {
-          "MinAttenuationDb": 45,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 48
-        },
-        {
-          "MinAttenuationDb": 40,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 42
-        },
-        {
-          "MinAttenuationDb": 49,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 51
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 28,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 31
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 29
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 29
-        },
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 29
-        },
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 19,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 21
-        },
-        {
-          "MinAttenuationDb": 35,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 42
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 29
-        },
-        {
-          "MinAttenuationDb": 20,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 21
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 35
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 35
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 36
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623110400000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 25
-        },
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 25
-        },
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 25
-        },
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 25
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622851200000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 31,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 35
-        },
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 32
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 33
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622851200000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 28,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 28,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 28,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 28,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 28,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 36,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 40
-        },
-        {
-          "MinAttenuationDb": 36,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 40
-        },
-        {
-          "MinAttenuationDb": 39,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 41
-        },
-        {
-          "MinAttenuationDb": 35,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 39
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622851200000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 17,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 20
-        },
-        {
-          "MinAttenuationDb": 25,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 26
-        },
-        {
-          "MinAttenuationDb": 22,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 24
-        },
-        {
-          "MinAttenuationDb": 22,
-          "SecondsSinceLastScan": 120,
-          "TypicalAttenuationDb": 24
-        },
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 25
-        },
-        {
-          "MinAttenuationDb": 24,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 26
-        },
-        {
-          "MinAttenuationDb": 18,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 20
-        },
-        {
-          "MinAttenuationDb": 41,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 42
-        },
-        {
-          "MinAttenuationDb": 33,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 36
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623110400000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 25
-        },
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 25
-        },
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 25
-        },
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 25
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 34,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 34,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 34,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 35
-        },
-        {
-          "MinAttenuationDb": 34,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 35
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 45,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 50
-        },
-        {
-          "MinAttenuationDb": 44,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 50
-        },
-        {
-          "MinAttenuationDb": 44,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 49
-        },
-        {
-          "MinAttenuationDb": 44,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 49
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622851200000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 28,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 31,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 32
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 31
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622851200000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 28,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 28,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 28,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 41,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 43
-        },
-        {
-          "MinAttenuationDb": 41,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 43
-        },
-        {
-          "MinAttenuationDb": 41,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 41
-        },
-        {
-          "MinAttenuationDb": 41,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 43
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 24,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 25
-        },
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 25
-        },
-        {
-          "MinAttenuationDb": 18,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 21
-        },
-        {
-          "MinAttenuationDb": 33,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 35
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 16,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 19
-        },
-        {
-          "MinAttenuationDb": 28,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 28
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623110400000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 45,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 49
-        },
-        {
-          "MinAttenuationDb": 43,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 49
-        },
-        {
-          "MinAttenuationDb": 44,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 48
-        },
-        {
-          "MinAttenuationDb": 41,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 48
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622851200000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 28
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 31,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 32
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 32
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 32
-        },
-        {
-          "MinAttenuationDb": 28,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 31
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 35
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 31,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 31
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623110400000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 48,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 52
-        },
-        {
-          "MinAttenuationDb": 48,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 52
-        },
-        {
-          "MinAttenuationDb": 48,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 51
-        },
-        {
-          "MinAttenuationDb": 48,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 52
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 47,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 51
-        },
-        {
-          "MinAttenuationDb": 47,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 53
-        },
-        {
-          "MinAttenuationDb": 48,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 52
-        },
-        {
-          "MinAttenuationDb": 49,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 54
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622764800000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 34
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 28,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622851200000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 28,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 28,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 28,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 34,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 35
-        },
-        {
-          "MinAttenuationDb": 34,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 35
-        },
-        {
-          "MinAttenuationDb": 34,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 35
-        },
-        {
-          "MinAttenuationDb": 34,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 35
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622851200000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 28
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 29
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 35
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 31,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 35
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 31,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 35
-        },
-        {
-          "MinAttenuationDb": 33,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 46,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 52
-        },
-        {
-          "MinAttenuationDb": 46,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 52
-        },
-        {
-          "MinAttenuationDb": 49,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 54
-        },
-        {
-          "MinAttenuationDb": 50,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 54
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 32
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 32
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 32
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 32
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623110400000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 22,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 24
-        },
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 25
-        },
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 24
-        },
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 25
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623110400000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 41,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 44
-        },
-        {
-          "MinAttenuationDb": 43,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 45
-        },
-        {
-          "MinAttenuationDb": 45,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 52
-        },
-        {
-          "MinAttenuationDb": 44,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 46
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 36,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 40
-        },
-        {
-          "MinAttenuationDb": 36,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 40
-        },
-        {
-          "MinAttenuationDb": 36,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 40
-        },
-        {
-          "MinAttenuationDb": 36,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 40
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 42,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 48
-        },
-        {
-          "MinAttenuationDb": 44,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 47
-        },
-        {
-          "MinAttenuationDb": 44,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 47
-        },
-        {
-          "MinAttenuationDb": 44,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 46
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622851200000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 28
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 17,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 21
-        },
-        {
-          "MinAttenuationDb": 28,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 29
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 43,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 46
-        },
-        {
-          "MinAttenuationDb": 43,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 45
-        },
-        {
-          "MinAttenuationDb": 41,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 45
-        },
-        {
-          "MinAttenuationDb": 47,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 48
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 31,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 39
-        },
-        {
-          "MinAttenuationDb": 35,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 39
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 33
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 32
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 31
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622764800000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 21,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 23
-        },
-        {
-          "MinAttenuationDb": 18,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 22
-        },
-        {
-          "MinAttenuationDb": 17,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 21
-        },
-        {
-          "MinAttenuationDb": 18,
-          "SecondsSinceLastScan": 120,
-          "TypicalAttenuationDb": 21
-        },
-        {
-          "MinAttenuationDb": 16,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 19
-        },
-        {
-          "MinAttenuationDb": 44,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 50
-        },
-        {
-          "MinAttenuationDb": 31,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 34
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 33,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 33,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 34
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 48,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 51
-        },
-        {
-          "MinAttenuationDb": 48,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 52
-        },
-        {
-          "MinAttenuationDb": 48,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 53
-        },
-        {
-          "MinAttenuationDb": 48,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 52
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623110400000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 41,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 47
-        },
-        {
-          "MinAttenuationDb": 41,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 46
-        },
-        {
-          "MinAttenuationDb": 41,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 46
-        },
-        {
-          "MinAttenuationDb": 41,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 47
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 29
-        },
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 29
-        },
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 29
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 29
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 31
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622851200000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 32
-        },
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 32
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 33
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 21,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 23
-        },
-        {
-          "MinAttenuationDb": 21,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 24
-        },
-        {
-          "MinAttenuationDb": 20,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 22
-        },
-        {
-          "MinAttenuationDb": 21,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 23
-        },
-        {
-          "MinAttenuationDb": 24,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 26
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 40,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 45
-        },
-        {
-          "MinAttenuationDb": 40,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 45
-        },
-        {
-          "MinAttenuationDb": 40,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 46
-        },
-        {
-          "MinAttenuationDb": 41,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 44
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 32
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 19,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 21
-        },
-        {
-          "MinAttenuationDb": 18,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 20
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623110400000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 24
-        },
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 24
-        },
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 25
-        },
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 24
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 29
-        },
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 29
-        },
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 29
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 29
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 28,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 28,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 28,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 31
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 33,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 35
-        },
-        {
-          "MinAttenuationDb": 33,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 35
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 33
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 40,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 47
-        },
-        {
-          "MinAttenuationDb": 40,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 47
-        },
-        {
-          "MinAttenuationDb": 45,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 53
-        },
-        {
-          "MinAttenuationDb": 39,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 40
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 17,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 21
-        },
-        {
-          "MinAttenuationDb": 18,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 21
-        },
-        {
-          "MinAttenuationDb": 20,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 22
-        },
-        {
-          "MinAttenuationDb": 18,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 21
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622851200000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 36
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623110400000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 41,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 46
-        },
-        {
-          "MinAttenuationDb": 41,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 46
-        },
-        {
-          "MinAttenuationDb": 41,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 46
-        },
-        {
-          "MinAttenuationDb": 41,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 46
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623110400000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 25
-        },
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 25
-        },
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 24
-        },
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 25
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623110400000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 50,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 52
         },
         {
           "MinAttenuationDb": 52,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 53
-        },
-        {
-          "MinAttenuationDb": 47,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 49
-        },
-        {
-          "MinAttenuationDb": 46,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 48
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 56
         }
       ]
     },
     {
       "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
+      "DateMillisSinceEpoch": 1626393600000,
       "Infectiousness": 1,
       "ReportType": 1,
       "ScanInstances": [
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 29
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 29
-        },
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 29
-        },
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 29
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 47,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 52
-        },
-        {
-          "MinAttenuationDb": 45,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 51
-        },
-        {
-          "MinAttenuationDb": 48,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 52
-        },
-        {
-          "MinAttenuationDb": 48,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 52
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 40,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 43
-        },
         {
           "MinAttenuationDb": 39,
           "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 43
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
         },
         {
           "MinAttenuationDb": 39,
           "SecondsSinceLastScan": 300,
           "TypicalAttenuationDb": 42
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
         },
         {
           "MinAttenuationDb": 40,
           "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 43,
+          "SecondsSinceLastScan": 180,
           "TypicalAttenuationDb": 44
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622851200000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
+        },
         {
-          "MinAttenuationDb": 32,
+          "MinAttenuationDb": 43,
           "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 35
+          "TypicalAttenuationDb": 47
         },
         {
-          "MinAttenuationDb": 32,
+          "MinAttenuationDb": 43,
           "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 35
-        },
-        {
-          "MinAttenuationDb": 31,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 36
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622764800000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 28
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 28
-        },
-        {
-          "MinAttenuationDb": 24,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 28
-        },
-        {
-          "MinAttenuationDb": 24,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 27
-        },
-        {
-          "MinAttenuationDb": 25,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 28
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 45,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 48
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622851200000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 24,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 26
-        },
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 25
-        },
-        {
-          "MinAttenuationDb": 24,
-          "SecondsSinceLastScan": 120,
-          "TypicalAttenuationDb": 27
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 28
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 25,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 28
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 30
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 36,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 40
-        },
-        {
-          "MinAttenuationDb": 36,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 40
-        },
-        {
-          "MinAttenuationDb": 36,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 39
-        },
-        {
-          "MinAttenuationDb": 36,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 40
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622851200000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 17,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 19
-        },
-        {
-          "MinAttenuationDb": 16,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 19
-        },
-        {
-          "MinAttenuationDb": 17,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 19
-        },
-        {
-          "MinAttenuationDb": 16,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 19
-        },
-        {
-          "MinAttenuationDb": 16,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 19
-        },
-        {
-          "MinAttenuationDb": 17,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 19
-        },
-        {
-          "MinAttenuationDb": 17,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 20
-        },
-        {
-          "MinAttenuationDb": 16,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 18
-        },
-        {
-          "MinAttenuationDb": 17,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 19
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622851200000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 28,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 28,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 28,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 29
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 29
-        },
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 29
-        },
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 29
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623110400000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 41,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 46
-        },
-        {
-          "MinAttenuationDb": 41,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 46
-        },
-        {
-          "MinAttenuationDb": 41,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 46
-        },
-        {
-          "MinAttenuationDb": 41,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 46
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623110400000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 42,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 52
-        },
-        {
-          "MinAttenuationDb": 42,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 50
-        },
-        {
-          "MinAttenuationDb": 42,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 50
+          "TypicalAttenuationDb": 54
         },
         {
           "MinAttenuationDb": 43,
           "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 49
+        },
+        {
+          "MinAttenuationDb": 46,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 50
+        },
+        {
+          "MinAttenuationDb": 43,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 55
+        },
+        {
+          "MinAttenuationDb": 43,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 46
+        },
+        {
+          "MinAttenuationDb": 43,
+          "SecondsSinceLastScan": 240,
           "TypicalAttenuationDb": 53
         }
       ]
     },
     {
       "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622764800000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 37
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 34
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 33
-        },
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 33
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622851200000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 28,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 28,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 28,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 28,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 28,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 29
-        },
-        {
-          "MinAttenuationDb": 28,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 28,
-          "SecondsSinceLastScan": 120,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 29
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 28
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622764800000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 37
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623110400000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 48,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 52
-        },
-        {
-          "MinAttenuationDb": 48,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 52
-        },
-        {
-          "MinAttenuationDb": 46,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 51
-        },
-        {
-          "MinAttenuationDb": 48,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 52
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 37,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 38
-        },
-        {
-          "MinAttenuationDb": 38,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 39
-        },
-        {
-          "MinAttenuationDb": 38,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 39
-        },
-        {
-          "MinAttenuationDb": 38,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 39
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
+      "DateMillisSinceEpoch": 1626393600000,
       "Infectiousness": 1,
       "ReportType": 1,
       "ScanInstances": [
         {
           "MinAttenuationDb": 44,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 46
-        },
-        {
-          "MinAttenuationDb": 42,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 51
-        },
-        {
-          "MinAttenuationDb": 47,
           "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 51
+          "TypicalAttenuationDb": 45
         },
         {
           "MinAttenuationDb": 42,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 48
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 46
         },
         {
           "MinAttenuationDb": 41,
@@ -8984,169 +10301,269 @@
           "TypicalAttenuationDb": 45
         },
         {
+          "MinAttenuationDb": 43,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 46
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 61
+        },
+        {
+          "MinAttenuationDb": 28,
+          "SecondsSinceLastScan": 180,
+          "TypicalAttenuationDb": 30
+        },
+        {
           "MinAttenuationDb": 45,
+          "SecondsSinceLastScan": 180,
+          "TypicalAttenuationDb": 47
+        },
+        {
+          "MinAttenuationDb": 64,
           "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 48
+          "TypicalAttenuationDb": 79
+        },
+        {
+          "MinAttenuationDb": 35,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 37,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 45
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 44
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 50
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 53,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 57
+        },
+        {
+          "MinAttenuationDb": 56,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 60
+        },
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 44
+        },
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 44
         },
         {
           "MinAttenuationDb": 43,
           "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 46
+          "TypicalAttenuationDb": 44
         },
         {
-          "MinAttenuationDb": 45,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 46
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 44
         }
       ]
     },
     {
       "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622764800000,
+      "DateMillisSinceEpoch": 1626393600000,
       "Infectiousness": 1,
       "ReportType": 1,
       "ScanInstances": [
         {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 38
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 32,
+          "MinAttenuationDb": 54,
           "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 36
+          "TypicalAttenuationDb": 57
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 59
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 61
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
         }
       ]
     },
     {
       "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622851200000,
+      "DateMillisSinceEpoch": 1626480000000,
       "Infectiousness": 1,
       "ReportType": 1,
       "ScanInstances": [
         {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 27
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 65
         },
         {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 28
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 68
         },
         {
-          "MinAttenuationDb": 25,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 28
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 63
         },
         {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 28
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 27
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 28
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 28
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 27
-        },
-        {
-          "MinAttenuationDb": 28,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 31
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 65
         }
       ]
     },
     {
       "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622764800000,
+      "DateMillisSinceEpoch": 1626480000000,
       "Infectiousness": 1,
       "ReportType": 1,
       "ScanInstances": [
         {
-          "MinAttenuationDb": 22,
+          "MinAttenuationDb": 59,
           "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 24
+          "TypicalAttenuationDb": 70
         },
         {
-          "MinAttenuationDb": 22,
+          "MinAttenuationDb": 58,
           "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 24
+          "TypicalAttenuationDb": 62
         },
         {
-          "MinAttenuationDb": 22,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 24
-        },
-        {
-          "MinAttenuationDb": 22,
+          "MinAttenuationDb": 58,
           "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 24
+          "TypicalAttenuationDb": 67
         },
         {
-          "MinAttenuationDb": 20,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 24
-        },
-        {
-          "MinAttenuationDb": 22,
+          "MinAttenuationDb": 59,
           "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 24
-        },
-        {
-          "MinAttenuationDb": 20,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 24
+          "TypicalAttenuationDb": 69
         }
       ]
     },
     {
       "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 44
+        },
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 44
+        },
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 44
+        },
+        {
+          "MinAttenuationDb": 42,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 45
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 55,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 58
+        },
+        {
+          "MinAttenuationDb": 64,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 69
+        },
+        {
+          "MinAttenuationDb": 69,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 71
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626393600000,
       "Infectiousness": 1,
       "ReportType": 1,
       "ScanInstances": [
@@ -9158,304 +10575,465 @@
         {
           "MinAttenuationDb": 39,
           "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 43
-        },
-        {
-          "MinAttenuationDb": 40,
-          "SecondsSinceLastScan": 300,
           "TypicalAttenuationDb": 44
         },
         {
           "MinAttenuationDb": 42,
           "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 45
+        },
+        {
+          "MinAttenuationDb": 41,
+          "SecondsSinceLastScan": 300,
           "TypicalAttenuationDb": 43
         }
       ]
     },
     {
       "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622851200000,
+      "DateMillisSinceEpoch": 1626393600000,
       "Infectiousness": 1,
       "ReportType": 1,
       "ScanInstances": [
         {
-          "MinAttenuationDb": 17,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 20
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 63
         },
         {
-          "MinAttenuationDb": 16,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 17
+          "MinAttenuationDb": 63,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 67
         },
         {
-          "MinAttenuationDb": 15,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 18
+          "MinAttenuationDb": 60,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 62
         },
         {
-          "MinAttenuationDb": 16,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 17
-        },
-        {
-          "MinAttenuationDb": 15,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 16
-        },
-        {
-          "MinAttenuationDb": 15,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 16
-        },
-        {
-          "MinAttenuationDb": 20,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 22
-        },
-        {
-          "MinAttenuationDb": 20,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 21
-        },
-        {
-          "MinAttenuationDb": 20,
-          "SecondsSinceLastScan": 120,
-          "TypicalAttenuationDb": 22
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 66
         }
       ]
     },
     {
       "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623024000000,
+      "DateMillisSinceEpoch": 1626307200000,
       "Infectiousness": 1,
       "ReportType": 1,
       "ScanInstances": [
         {
-          "MinAttenuationDb": 36,
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626652800000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 61,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 64
+        },
+        {
+          "MinAttenuationDb": 64,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 70
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 69
+        },
+        {
+          "MinAttenuationDb": 67,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 72
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 42
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 42
+        },
+        {
+          "MinAttenuationDb": 40,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 43
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 65
+        },
+        {
+          "MinAttenuationDb": 62,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 66
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 64
+        },
+        {
+          "MinAttenuationDb": 60,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 66
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 38,
           "SecondsSinceLastScan": 300,
           "TypicalAttenuationDb": 39
         },
         {
-          "MinAttenuationDb": 36,
+          "MinAttenuationDb": 38,
           "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 37
+          "TypicalAttenuationDb": 42
         },
         {
-          "MinAttenuationDb": 36,
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 59
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 59
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
+        },
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 61
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 57,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 60
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 63
+        },
+        {
+          "MinAttenuationDb": 60,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 64
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 65
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626652800000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 26,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 27
+        },
+        {
+          "MinAttenuationDb": 26,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 28
+        },
+        {
+          "MinAttenuationDb": 26,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 28
+        },
+        {
+          "MinAttenuationDb": 26,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 28
+        },
+        {
+          "MinAttenuationDb": 26,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 27
+        },
+        {
+          "MinAttenuationDb": 26,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 29
+        },
+        {
+          "MinAttenuationDb": 27,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 29
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 41
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 66
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 62
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 68
+        },
+        {
+          "MinAttenuationDb": 58,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 71
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626480000000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 64
+        },
+        {
+          "MinAttenuationDb": 63,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 66
+        },
+        {
+          "MinAttenuationDb": 64,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 67
+        },
+        {
+          "MinAttenuationDb": 70,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 71
+        },
+        {
+          "MinAttenuationDb": 66,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 74
+        },
+        {
+          "MinAttenuationDb": 59,
+          "SecondsSinceLastScan": 240,
+          "TypicalAttenuationDb": 67
+        },
+        {
+          "MinAttenuationDb": 60,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 68
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626307200000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 42
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 38,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        }
+      ]
+    },
+    {
+      "CalibrationConfidence": 3,
+      "DateMillisSinceEpoch": 1626566400000,
+      "Infectiousness": 1,
+      "ReportType": 1,
+      "ScanInstances": [
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 39,
+          "SecondsSinceLastScan": 300,
+          "TypicalAttenuationDb": 40
+        },
+        {
+          "MinAttenuationDb": 40,
           "SecondsSinceLastScan": 300,
           "TypicalAttenuationDb": 40
         },
         {
           "MinAttenuationDb": 37,
           "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 39
+          "TypicalAttenuationDb": 40
         }
       ]
     },
     {
       "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623110400000,
+      "DateMillisSinceEpoch": 1626307200000,
       "Infectiousness": 1,
       "ReportType": 1,
       "ScanInstances": [
         {
-          "MinAttenuationDb": 27,
+          "MinAttenuationDb": 48,
           "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 29
+          "TypicalAttenuationDb": 49
         },
         {
-          "MinAttenuationDb": 27,
+          "MinAttenuationDb": 48,
           "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 29
+          "TypicalAttenuationDb": 49
         },
         {
-          "MinAttenuationDb": 27,
+          "MinAttenuationDb": 46,
           "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 29
+          "TypicalAttenuationDb": 49
         },
         {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 29
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622764800000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 36
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 37
-        },
-        {
-          "MinAttenuationDb": 32,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 37
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622851200000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 28
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 28
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 28
-        },
-        {
-          "MinAttenuationDb": 27,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 29
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 28
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 28
-        },
-        {
-          "MinAttenuationDb": 26,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 28
-        },
-        {
-          "MinAttenuationDb": 25,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 27
-        },
-        {
-          "MinAttenuationDb": 24,
-          "SecondsSinceLastScan": 180,
-          "TypicalAttenuationDb": 26
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622937600000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 30,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 31
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 30
-        },
-        {
-          "MinAttenuationDb": 29,
-          "SecondsSinceLastScan": 240,
-          "TypicalAttenuationDb": 31
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623110400000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 25
-        },
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 25
-        },
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 24
-        },
-        {
-          "MinAttenuationDb": 23,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 25
-        }
-      ]
-    },
-    {
-      "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1623110400000,
-      "Infectiousness": 1,
-      "ReportType": 1,
-      "ScanInstances": [
-        {
-          "MinAttenuationDb": 45,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 47
-        },
-        {
-          "MinAttenuationDb": 50,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 55
-        },
-        {
-          "MinAttenuationDb": 50,
-          "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 53
-        },
-        {
-          "MinAttenuationDb": 45,
+          "MinAttenuationDb": 47,
           "SecondsSinceLastScan": 300,
           "TypicalAttenuationDb": 49
         }
@@ -9463,34 +11041,34 @@
     },
     {
       "CalibrationConfidence": 3,
-      "DateMillisSinceEpoch": 1622851200000,
+      "DateMillisSinceEpoch": 1626307200000,
       "Infectiousness": 1,
       "ReportType": 1,
       "ScanInstances": [
         {
-          "MinAttenuationDb": 28,
+          "MinAttenuationDb": 54,
           "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
+          "TypicalAttenuationDb": 58
         },
         {
-          "MinAttenuationDb": 27,
+          "MinAttenuationDb": 54,
           "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
+          "TypicalAttenuationDb": 57
         },
         {
-          "MinAttenuationDb": 27,
+          "MinAttenuationDb": 53,
           "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
+          "TypicalAttenuationDb": 59
         },
         {
-          "MinAttenuationDb": 28,
+          "MinAttenuationDb": 53,
           "SecondsSinceLastScan": 300,
-          "TypicalAttenuationDb": 30
+          "TypicalAttenuationDb": 57
         }
       ]
     }
   ],
-  "generated_at": "2021-06-08T23:09:50.5520870+09:00",
+  "generated_at": "2021-07-19T18:06:12.2302140+09:00",
   "exposure_configuration": {
     "google_exposure_config": {
       "attenuation_scores": [
@@ -9593,17 +11171,14 @@
       "days_since_exposure_threshold": 0,
       "infectiousness_weights": {
         "High": 1.0,
-        "Standard": 1.0,
-        "None": 1.0
+        "Standard": 1.0
       },
-      "minimum_risk_score": 0.0,
+      "minimum_window_score": 0.0,
       "report_type_weights": {
         "ConfirmedClinicalDiagnosis": 1.0,
         "ConfirmedTest": 1.0,
         "SelfReport": 1.0,
-        "Recursive": 1.0,
-        "Revoked": 1.0,
-        "Unknown": 1.0
+        "Recursive": 1.0
       }
     },
     "apple_exposure_config_v1": {
