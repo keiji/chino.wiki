@@ -1,17 +1,17 @@
 ```
 {
-  "id": "iPhone8,4--1187230928",
+  "id": "iPhone8,4-24149654",
   "en_version": "1",
   "exposure_summary": {
     "AttenuationDurationsInMinutes": [
       1800,
-      0,
+      1560,
       0
     ],
-    "DaysSinceLastExposure": 1,
-    "MatchedKeyCount": 1,
+    "DaysSinceLastExposure": 0,
+    "MatchedKeyCount": 11,
     "MaximumRiskScore": 255,
-    "SummationRiskScore": 1280
+    "SummationRiskScore": 10280
   },
   "exposure_informations": [
     {
@@ -22,15 +22,145 @@
         0
       ],
       "AttenuationValue": 4,
-      "DateMillisSinceEpoch": 1628812800000,
+      "DateMillisSinceEpoch": 1629331200000,
       "DurationInMillis": 1800000.0,
+      "TotalRiskScore": 255,
+      "TransmissionRiskLevel": 4
+    },
+    {
+      "AttenuationDurationsInMillis": [
+        1800000,
+        0,
+        0,
+        0
+      ],
+      "AttenuationValue": 5,
+      "DateMillisSinceEpoch": 1630281600000,
+      "DurationInMillis": 1800000.0,
+      "TotalRiskScore": 255,
+      "TransmissionRiskLevel": 4
+    },
+    {
+      "AttenuationDurationsInMillis": [
+        1800000,
+        0,
+        0,
+        0
+      ],
+      "AttenuationValue": 4,
+      "DateMillisSinceEpoch": 1629244800000,
+      "DurationInMillis": 1800000.0,
+      "TotalRiskScore": 255,
+      "TransmissionRiskLevel": 4
+    },
+    {
+      "AttenuationDurationsInMillis": [
+        1800000,
+        600000,
+        0,
+        0
+      ],
+      "AttenuationValue": 4,
+      "DateMillisSinceEpoch": 1629158400000,
+      "DurationInMillis": 1800000.0,
+      "TotalRiskScore": 255,
+      "TransmissionRiskLevel": 4
+    },
+    {
+      "AttenuationDurationsInMillis": [
+        1800000,
+        180000,
+        0,
+        0
+      ],
+      "AttenuationValue": 4,
+      "DateMillisSinceEpoch": 1629072000000,
+      "DurationInMillis": 1800000.0,
+      "TotalRiskScore": 160,
+      "TransmissionRiskLevel": 4
+    },
+    {
+      "AttenuationDurationsInMillis": [
+        1800000,
+        0,
+        0,
+        0
+      ],
+      "AttenuationValue": 5,
+      "DateMillisSinceEpoch": 1630195200000,
+      "DurationInMillis": 1800000.0,
+      "TotalRiskScore": 255,
+      "TransmissionRiskLevel": 4
+    },
+    {
+      "AttenuationDurationsInMillis": [
+        1800000,
+        0,
+        0,
+        0
+      ],
+      "AttenuationValue": 5,
+      "DateMillisSinceEpoch": 1630108800000,
+      "DurationInMillis": 1800000.0,
+      "TotalRiskScore": 255,
+      "TransmissionRiskLevel": 4
+    },
+    {
+      "AttenuationDurationsInMillis": [
+        1560000,
+        360000,
+        0,
+        0
+      ],
+      "AttenuationValue": 4,
+      "DateMillisSinceEpoch": 1630281600000,
+      "DurationInMillis": 1800000.0,
+      "TotalRiskScore": 255,
+      "TransmissionRiskLevel": 4
+    },
+    {
+      "AttenuationDurationsInMillis": [
+        1260000,
+        0,
+        0,
+        0
+      ],
+      "AttenuationValue": 4,
+      "DateMillisSinceEpoch": 1630281600000,
+      "DurationInMillis": 1260000.0,
+      "TotalRiskScore": 255,
+      "TransmissionRiskLevel": 4
+    },
+    {
+      "AttenuationDurationsInMillis": [
+        1260000,
+        0,
+        0,
+        0
+      ],
+      "AttenuationValue": 5,
+      "DateMillisSinceEpoch": 1630281600000,
+      "DurationInMillis": 1260000.0,
+      "TotalRiskScore": 255,
+      "TransmissionRiskLevel": 4
+    },
+    {
+      "AttenuationDurationsInMillis": [
+        780000,
+        480000,
+        0,
+        0
+      ],
+      "AttenuationValue": 4,
+      "DateMillisSinceEpoch": 1630281600000,
+      "DurationInMillis": 1260000.0,
       "TotalRiskScore": 255,
       "TransmissionRiskLevel": 4
     }
   ],
   "daily_summaries": null,
   "exposure_windows": null,
-  "generated_at": "2021-08-15T00:55:42.2744440+09:00",
+  "generated_at": "2021-08-30T19:32:52.7137090+09:00",
   "exposure_configuration": {
     "google_exposure_config": {
       "attenuation_scores": [
