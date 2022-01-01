@@ -3,9 +3,9 @@
   "id": "iPhone8,4-24149654",
   "en_version": "1",
   "exposure_summary": {
-    "AttenuationDurationsInMinutes": [
-      1800,
-      1560,
+    "AttenuationDurationsInMillis": [
+      1800000,
+      1560000,
       0
     ],
     "DaysSinceLastExposure": 0,
