@@ -3,8 +3,8 @@
   "id": "Pixel_3-1522947672",
   "en_version": "18213016000",
   "exposure_summary": {
-    "AttenuationDurationsInMinutes": [
-      30,
+    "AttenuationDurationsInMillis": [
+      1800000,
       0,
       0
     ],
